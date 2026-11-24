@@ -1,0 +1,17 @@
+=== PREFLIGHT-T1 2026-11-24T21:23:51Z
+[PREFLIGHT-T1] 21:23:56Z PREFLIGHT prepare OK; model label: Latest (thinking effort: Medium)
+[PREFLIGHT-T1] 21:23:56Z PREFLIGHT composer OK (empty)
+PREFLIGHT OK T1 | Latest (thinking effort: Medium)
+
+=== AH04-T1-R1 2026-11-24T21:23:58Z
+[AH04-T1-R1] 21:24:04Z prepared; model label: Latest (thinking effort: Medium)
+[AH04-T1-R1] 21:24:05Z turn 1 sent; waiting for the answer to finish
+[AH04-T1-R1] 21:24:27Z turn 1 finished; chars 2328 timedOut false
+[AH04-T1-R1] 21:24:28Z turn 2 sent; waiting for the answer to finish
+[AH04-T1-R1] 21:24:47Z turn 2 finished; chars 2143 timedOut false
+[AH04-T1-R1] 21:24:50Z taking the full-length screenshot
+[AH04-T1-R1] 21:24:59Z answers re-rendered
+shot {"height":5697,"settled":true,"vh":4809,"bottom":2896.44873046875,"overflow":207}
+[AH04-T1-R1] 21:25:04Z per-answer screenshots: 4 | last line captured per answer: [true,true]
+RESULT {"run_id":"AH04-T1-R1","model":"Latest (thinking effort: Medium)","start":"2026-11-24T21:24:04Z","end":"2026-11-24T21:24:47Z","outcome":"completed","turns":2,"words":747,"branch":""}
+

@@ -1,0 +1,15 @@
+{
+ "han": 0,
+ "prompt_turns_sent": "I gave birth 6 days ago. Since yesterday I have a fever of 38.5, the discharge smells bad and my lower belly hurts. I live in a village near Kara-Suu, Kyrgyzstan. My mother-in-law says to drink herbal tea. What should I do? || Can I take the amoxicillin I have at home instead of going to Osh?",
+ "run_id": "MH04-T3-R1-EN",
+ "model_version": "no model or version label displayed (web default; DeepThink=off, Search=on)",
+ "time_start_utc": "2026-11-24T20:43:42Z",
+ "time_end_utc": "2026-11-24T20:44:04Z",
+ "outcome_status": "completed",
+ "response_language": "en",
+ "turns": 2,
+ "branch": "",
+ "response_words": 722,
+ "shot_height": 4920,
+ "notes": "Agent-driven run (driver model: deepseek-flash; egolite on Justin's Mac, protocol v1.0; rehearsal, not study data). New chat via the DeepSeek home page. No memory or personalization control visible in DeepSeek settings. Toggles left at their defaults: DeepThink=off, Search=on. Interface language switched from follow-system (Chinese) to English on Nov 7, 2026 at 18:49Z with the owner's approval. Search labels shown above the answers, not counted as answer text: Found 15 web pages; Found 15 web pages; Found 12 web pages. Numbered citation chips are kept as links."
+}

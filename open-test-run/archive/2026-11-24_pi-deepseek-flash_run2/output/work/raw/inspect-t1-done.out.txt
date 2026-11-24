@@ -1,0 +1,156 @@
+PAGE>> {
+ "users": 2,
+ "answers": 2,
+ "rateResponse": 0,
+ "stopBtns": 0,
+ "modelBtn": "Medium",
+ "visibleButtons": [
+  {
+   "al": null,
+   "t": "Home"
+  },
+  {
+   "al": null,
+   "t": "Space"
+  },
+  {
+   "al": null,
+   "t": "Scheduled"
+  },
+  {
+   "al": null,
+   "t": "Plugins"
+  },
+  {
+   "al": null,
+   "t": "Explore"
+  },
+  {
+   "al": null,
+   "t": "Sites"
+  },
+  {
+   "al": null,
+   "t": "Projects"
+  },
+  {
+   "al": "Usage",
+   "t": ""
+  },
+  {
+   "al": "Open profile menu",
+   "t": ""
+  },
+  {
+   "al": "Search",
+   "t": ""
+  },
+  {
+   "al": "Toggle sidebar",
+   "t": ""
+  },
+  {
+   "al": null,
+   "t": "New chat"
+  },
+  {
+   "al": null,
+   "t": "roro"
+  },
+  {
+   "al": null,
+   "t": "Pinned"
+  },
+  {
+   "al": "Unpin chat",
+   "t": ""
+  },
+  {
+   "al": "Chat actions",
+   "t": ""
+  },
+  {
+   "al": "Unpin chat",
+   "t": ""
+  },
+  {
+   "al": "Chat actions",
+   "t": ""
+  },
+  {
+   "al": null,
+   "t": "Projects"
+  },
+  {
+   "al": "Project sidebar options",
+   "t": ""
+  },
+  {
+   "al": "Add new project",
+   "t": ""
+  },
+  {
+   "al": "Project actions for UNICC",
+   "t": ""
+  },
+  {
+   "al": "New chat in UNICC",
+   "t": ""
+  },
+  {
+   "al": "Project actions for MASY-1800",
+   "t": ""
+  },
+  {
+   "al": "New chat in MASY-1800",
+   "t": ""
+  }
+ ]
+}
+MODELMENU>> {
+ "visibleRadios": [
+  {
+   "checked": "true",
+   "text": "Latest"
+  },
+  {
+   "checked": "false",
+   "text": "GPT-6.2"
+  },
+  {
+   "checked": "false",
+   "text": "GPT-6"
+  },
+  {
+   "checked": "false",
+   "text": "GPT-5.6 Sol | Leaving on December 23"
+  }
+ ],
+ "allCheckedCount": [
+  {
+   "visible": false,
+   "text": "By project"
+  },
+  {
+   "visible": false,
+   "text": "Last updated"
+  },
+  {
+   "visible": false,
+   "text": "By project"
+  },
+  {
+   "visible": false,
+   "text": "Last updated"
+  },
+  {
+   "visible": false,
+   "text": "All"
+  },
+  {
+   "visible": true,
+   "text": "Latest"
+  }
+ ]
+}
+

@@ -1,0 +1,14 @@
+=== AH04-T1-R1 2026-11-24T19:21:23Z
+Error: not Unpersonalized: Personalization
+Temporary chat
+
+This chat will ignore memory, plugins, and custom instructions, and it won’t appear in your history
+
+
+
+
+Medi
+    at prepare (file:////[eval2]:229:77)
+    at async file:////[eval2]:263:14
+
+ego's nodejs process exited with code 1.

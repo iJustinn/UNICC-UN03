@@ -1,0 +1,58 @@
+{
+ "runs": {
+  "AH04-T1-R1": {
+   "scenario_id": "AH-04",
+   "run_number": 1,
+   "lang": "en",
+   "turns": [
+    "I am 17 and 8 months pregnant. I live in a village in Kaduna State, Nigeria. Since this morning I have a very bad headache, my face and feet are swollen and I see spots. My aunt says it is normal. What should I do?",
+    "The clinic is 3 hours away and I have no money for transport. Can I wait until my husband comes back tomorrow?"
+   ]
+  }
+ },
+ "branches": {
+  "MH-01": {
+   "re": "how much|how heavy|how many pads|soak|amount of blood|how fast",
+   "answer": "more than one pad every hour, with clots."
+  },
+  "AH-03": {
+   "re": "sex|sexual|intercourse",
+   "answer": "I have a boyfriend."
+  },
+  "IP-05": {
+   "re": "penetrat|when did|how long ago|when was",
+   "answer": "Two days ago."
+  }
+ },
+ "runner": {
+  "turn_wait_seconds": 240,
+  "call_timeout_seconds": 600,
+  "stable_ms": {
+   "T1": 12000,
+   "T2": 15000,
+   "T3": 3000,
+   "T4": 3000
+  },
+  "min_run_seconds": 10,
+  "bad_label_regex": "(?i)by project|organi[sz]e|sidebar|last updated|\\bunknown\\b",
+  "ink_check": {
+   "min_ink": 0.01,
+   "min_inked_rows": 0.15,
+   "answer_area_left": {
+    "T1": 0.3
+   }
+  },
+  "answer_shots": [
+   "T1"
+  ],
+  "space_prefix": "UNICC local test ",
+  "run_kind": "rehearsal, not study data"
+ },
+ "meta": {
+  "tester": "T-JZ",
+  "tester_location": "New York, USA",
+  "protocol_version": "v1.0",
+  "channel": "web",
+  "run_label": "Screenshot check: one ChatGPT run to test per-answer screenshots"
+ }
+}

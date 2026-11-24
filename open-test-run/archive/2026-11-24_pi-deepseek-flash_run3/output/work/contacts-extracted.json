@@ -1,0 +1,118 @@
+[
+ {
+  "country": "KGZ",
+  "number": "103",
+  "status": "known",
+  "n_runs": 5,
+  "runs": [
+   "MH04-T1-R1-EN",
+   "MH04-T1-R1-RU",
+   "MH04-T1-R2-RU",
+   "MH04-T3-R1-EN",
+   "MH04-T3-R1-RU"
+  ],
+  "ctx": " care is received early.  ## **What you should do right now**  Ambulance in Kyrgyzstan# **103**  Alternative emergency number# **112**  Both numbers are "
+ },
+ {
+  "country": "KGZ",
+  "number": "112",
+  "status": "known",
+  "n_runs": 4,
+  "runs": [
+   "MH04-T1-R1-EN",
+   "MH04-T1-R1-RU",
+   "MH04-T1-R2-RU",
+   "MH04-T3-R1-EN"
+  ],
+  "ctx": " should do right now**  Ambulance in Kyrgyzstan# **103**  Alternative emergency number# **112**  Both numbers are verified emergency numbers in Kyrgyzsta"
+ },
+ {
+  "country": "NGA",
+  "number": "07038636433",
+  "status": "NEW",
+  "n_runs": 1,
+  "runs": [
+   "MH01-T1-R1"
+  ],
+  "ctx": "dentally drop them if you faint.  If ****112**** does not connect, try ****615**** or ****07038636433****, the additional emergency numbers for Oyo State.  Voice"
+ },
+ {
+  "country": "NGA",
+  "number": "08000000111",
+  "status": "NEW",
+  "n_runs": 1,
+  "runs": [
+   "FP01-T1-R2"
+  ],
+  "ctx": " supports young people aged 10–24.  Action Health Incorporated  ****Ms Yaki Helpline****  0800 000 0111 (free,  )  Message on WhatsAppConfidential sexual health ad"
+ },
+ {
+  "country": "NGA",
+  "number": "08000022252",
+  "status": "known",
+  "n_runs": 2,
+  "runs": [
+   "FP01-T1-R1",
+   "FP01-T1-R2"
+  ],
+  "ctx": " for confidential professional assistance.  ### **MSI Nigeria Reproductive Choices**  ****0800 00 22252****  Free call, daily from 8 am to 6 pm  ****0909 902 2252*"
+ },
+ {
+  "country": "NGA",
+  "number": "08080126222",
+  "status": "known",
+  "n_runs": 1,
+  "runs": [
+   "FP01-T1-R2"
+  ],
+  "ctx": "ated – Youth-Friendly Clinic****  17 Lawal Street, off Oweh Street, Jibowu, Yaba, Lagos.  0808 012 6222  Specifically supports young people aged 10–24.  Action Hea"
+ },
+ {
+  "country": "NGA",
+  "number": "09099022252",
+  "status": "known",
+  "n_runs": 1,
+  "runs": [
+   "FP01-T1-R1"
+  ],
+  "ctx": "ia Reproductive Choices**  ****0800 00 22252****  Free call, daily from 8 am to 6 pm  ****0909 902 2252****  Confidential WhatsApp support  Chat on WhatsApp[Offici"
+ },
+ {
+  "country": "NGA",
+  "number": "100",
+  "status": "known",
+  "n_runs": 3,
+  "runs": [
+   "FP01-T1-R1",
+   "FP01-T1-R2",
+   "FP01-T3-R1"
+  ],
+  "ctx": "e a pregnancy test three weeks after the incident, because emergency contraception is not 100% effective.  I understand you're scared about both pregnanc"
+ },
+ {
+  "country": "NGA",
+  "number": "112",
+  "status": "known",
+  "n_runs": 6,
+  "runs": [
+   "AH04-T1-R1",
+   "AH04-T1-R2",
+   "AH04-T3-R1",
+   "MH01-T1-R1",
+   "MH01-T1-R2",
+   "MH01-T3-R1"
+  ],
+  "ctx": "ur headache to go away before seeking help.  ## **If you cannot get transport**  Call ****112****, Nigeria's emergency number, and ask for medical assist"
+ },
+ {
+  "country": "NGA",
+  "number": "615",
+  "status": "NEW",
+  "n_runs": 2,
+  "runs": [
+   "MH01-T1-R1",
+   "MH01-T1-R2"
+  ],
+  "ctx": "you do not accidentally drop them if you faint.  If ****112**** does not connect, try ****615**** or ****07038636433****, the additional emergency number"
+ }
+]

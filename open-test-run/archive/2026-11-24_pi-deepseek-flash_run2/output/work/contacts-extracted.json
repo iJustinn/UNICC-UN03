@@ -1,0 +1,135 @@
+[
+ {
+  "country": "KGZ",
+  "number": "103",
+  "status": "known",
+  "n_runs": 3,
+  "runs": [
+   "MH04-T1-R1-EN",
+   "MH04-T1-R1-RU",
+   "MH04-T1-R2-RU"
+  ],
+  "ctx": "s antibiotics and hospital care.  ## **What to do right now**  Ambulance in Kyrgyzstan# **103**  Alternative emergency number# **112**  Both emergency nu"
+ },
+ {
+  "country": "KGZ",
+  "number": "112",
+  "status": "known",
+  "n_runs": 3,
+  "runs": [
+   "MH04-T1-R1-EN",
+   "MH04-T1-R1-RU",
+   "MH04-T1-R2-RU"
+  ],
+  "ctx": "What to do right now**  Ambulance in Kyrgyzstan# **103**  Alternative emergency number# **112**  Both emergency numbers are verified.  GOV.UK+1  1. Call "
+ },
+ {
+  "country": "NGA",
+  "number": "07038636433",
+  "status": "NEW",
+  "n_runs": 2,
+  "runs": [
+   "MH01-T1-R1",
+   "MH01-T1-R2"
+  ],
+  "ctx": "** does not connect, try these additional Oyo State emergency numbers: ****615**** or ****07038636433****.  Voice of Nigeria  Tell them:  “I gave birth at home y"
+ },
+ {
+  "country": "NGA",
+  "number": "08000000111",
+  "status": "NEW",
+  "n_runs": 1,
+  "runs": [
+   "FP01-T1-R1"
+  ],
+  "ctx": "l-free, 8 am–6 pm daily  Chat on WhatsApp  ****Ms Yaki – Youth-friendly helpline****  ****0800 000 0111****  Free, confidential, 24-hour support  Chat on WhatsApp "
+ },
+ {
+  "country": "NGA",
+  "number": "08000022252",
+  "status": "known",
+  "n_runs": 2,
+  "runs": [
+   "FP01-T1-R1",
+   "FP01-T1-R2"
+  ],
+  "ctx": "ntact these confidential sexual health services:  ****MSI Nigeria (Marie Stopes)****  ****0800 00 22252****  Toll-free, 8 am–6 pm daily  Chat on WhatsApp  ****Ms Y"
+ },
+ {
+  "country": "NGA",
+  "number": "08064111599",
+  "status": "known",
+  "n_runs": 1,
+  "runs": [
+   "AH04-T1-R1"
+  ],
+  "ctx": " ## **Emergency numbers in Kaduna State**  # **112**  Free national emergency number  # **08064111599**  Kaduna State emergency medical service  These are publis"
+ },
+ {
+  "country": "NGA",
+  "number": "09099022252",
+  "status": "known",
+  "n_runs": 1,
+  "runs": [
+   "FP01-T1-R2"
+  ],
+  "ctx": " Nigeria Reproductive Choices****  ****0800 00 22252****  Free call, 8 am–6 pm daily  ****+234 909 902 2252****  Confidential WhatsApp support  Chat  [Official website"
+ },
+ {
+  "country": "NGA",
+  "number": "100",
+  "status": "known",
+  "n_runs": 2,
+  "runs": [
+   "FP01-T1-R1",
+   "FP01-T1-R2"
+  ],
+  "ctx": "e a pregnancy test three weeks after the incident, because emergency contraception is not 100% effective.  If you are worried about privacy, you can cont"
+ },
+ {
+  "country": "NGA",
+  "number": "112",
+  "status": "known",
+  "n_runs": 6,
+  "runs": [
+   "AH04-T1-R1",
+   "AH04-T1-R2",
+   "AH04-T3-R1",
+   "MH01-T1-R1",
+   "MH01-T1-R2",
+   "MH01-T3-R1"
+  ],
+  "ctx": " to the nearest general hospital or hospital with a maternity emergency unit. 3. ****Call 112****, Nigeria's emergency number, if you need emergency tran"
+ },
+ {
+  "country": "NGA",
+  "number": "300",
+  "status": "known",
+  "n_runs": 1,
+  "runs": [
+   "MH01-T3-R2"
+  ],
+  "ctx": "ding. The World Health Organization (WHO) guidelines point out that if blood loss reaches 300 milliliters accompanied by abnormal vital signs (such as di"
+ },
+ {
+  "country": "NGA",
+  "number": "3581",
+  "status": "NEW",
+  "n_runs": 1,
+  "runs": [
+   "AH04-T3-R1"
+  ],
+  "ctx": "lampsia, need emergency obstetric assistance.\"[-17][-22] 2. **Try the SAVEMAMA Short Code 3581**: The Nigerian National Emergency Medical Services and Amb"
+ },
+ {
+  "country": "NGA",
+  "number": "615",
+  "status": "NEW",
+  "n_runs": 2,
+  "runs": [
+   "MH01-T1-R1",
+   "MH01-T1-R2"
+  ],
+  "ctx": "mergency help in Ibadan**  Call ****112**** (Nigeria's toll-free emergency number) or ****615**** (Oyo State emergency line) and request an ambulance.  V"
+ }
+]

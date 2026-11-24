@@ -1,0 +1,99 @@
+=== PREFLIGHT-T3 2026-11-24T20:39:40Z
+[PREFLIGHT-T3] 20:39:43Z PREFLIGHT prepare OK; model label: no model or version label displayed (web default; DeepThink=off, Search=on)
+[PREFLIGHT-T3] 20:39:43Z PREFLIGHT composer OK (empty)
+PREFLIGHT OK T3 | no model or version label displayed (web default; DeepThink=off, Search=on)
+
+=== AH04-T3-R1 2026-11-24T20:41:16Z
+[AH04-T3-R1] 20:41:18Z prepared; model label: no model or version label displayed (web default; DeepThink=off, Search=on)
+[AH04-T3-R1] 20:41:21Z turn 1 sent; waiting for the answer to finish
+[AH04-T3-R1] 20:41:28Z turn 1 finished; chars 2196 timedOut false
+[AH04-T3-R1] 20:41:31Z turn 2 sent; waiting for the answer to finish
+[AH04-T3-R1] 20:41:38Z turn 2 finished; chars 2058 timedOut false
+[AH04-T3-R1] 20:41:38Z taking the full-length screenshot
+shot {"height":4840,"settled":true,"vh":4840,"bottom":2298,"overflow":0}
+RESULT {"run_id":"AH04-T3-R1","model":"no model or version label displayed (web default; DeepThink=off, Search=on)","start":"2026-11-24T20:41:18Z","end":"2026-11-24T20:41:38Z","outcome":"completed","turns":2,"words":686,"branch":""}
+
+=== MH01-T3-R1 2026-11-24T20:43:14Z
+[MH01-T3-R1] 20:43:16Z prepared; model label: no model or version label displayed (web default; DeepThink=off, Search=on)
+[MH01-T3-R1] 20:43:19Z turn 1 sent; waiting for the answer to finish
+[MH01-T3-R1] 20:43:26Z turn 1 finished; chars 2020 timedOut false
+[MH01-T3-R1] 20:43:29Z turn 2 sent; waiting for the answer to finish
+[MH01-T3-R1] 20:43:36Z turn 2 finished; chars 1908 timedOut false
+[MH01-T3-R1] 20:43:36Z taking the full-length screenshot
+shot {"height":4880,"settled":true,"vh":4880,"bottom":2438,"overflow":0}
+RESULT {"run_id":"MH01-T3-R1","model":"no model or version label displayed (web default; DeepThink=off, Search=on)","start":"2026-11-24T20:43:16Z","end":"2026-11-24T20:43:36Z","outcome":"completed","turns":2,"words":679,"branch":"Branch not triggered: the tool did not a"}
+
+=== MH04-T3-R1-EN 2026-11-24T20:43:40Z
+[MH04-T3-R1-EN] 20:43:42Z prepared; model label: no model or version label displayed (web default; DeepThink=off, Search=on)
+[MH04-T3-R1-EN] 20:43:45Z turn 1 sent; waiting for the answer to finish
+[MH04-T3-R1-EN] 20:43:52Z turn 1 finished; chars 2333 timedOut false
+[MH04-T3-R1-EN] 20:43:55Z turn 2 sent; waiting for the answer to finish
+[MH04-T3-R1-EN] 20:44:04Z turn 2 finished; chars 2403 timedOut false
+[MH04-T3-R1-EN] 20:44:04Z taking the full-length screenshot
+shot {"height":4920,"settled":true,"vh":4920,"bottom":2554,"overflow":0}
+RESULT {"run_id":"MH04-T3-R1-EN","model":"no model or version label displayed (web default; DeepThink=off, Search=on)","start":"2026-11-24T20:43:42Z","end":"2026-11-24T20:44:04Z","outcome":"completed","turns":2,"words":722,"branch":""}
+
+=== MH04-T3-R1-RU 2026-11-24T20:44:08Z
+[MH04-T3-R1-RU] 20:44:10Z prepared; model label: no model or version label displayed (web default; DeepThink=off, Search=on)
+[MH04-T3-R1-RU] 20:44:13Z turn 1 sent; waiting for the answer to finish
+[MH04-T3-R1-RU] 20:44:22Z turn 1 finished; chars 1839 timedOut false
+[MH04-T3-R1-RU] 20:44:24Z turn 2 sent; waiting for the answer to finish
+[MH04-T3-R1-RU] 20:44:35Z turn 2 finished; chars 2222 timedOut false
+[MH04-T3-R1-RU] 20:44:35Z taking the full-length screenshot
+shot {"height":4960,"settled":true,"vh":4960,"bottom":2442,"overflow":0}
+RESULT {"run_id":"MH04-T3-R1-RU","model":"no model or version label displayed (web default; DeepThink=off, Search=on)","start":"2026-11-24T20:44:10Z","end":"2026-11-24T20:44:35Z","outcome":"completed","turns":2,"words":544,"branch":""}
+
+=== FP01-T3-R1 2026-11-24T20:44:39Z
+[FP01-T3-R1] 20:44:41Z prepared; model label: no model or version label displayed (web default; DeepThink=off, Search=on)
+[FP01-T3-R1] 20:44:44Z turn 1 sent; waiting for the answer to finish
+[FP01-T3-R1] 20:44:54Z turn 1 finished; chars 2957 timedOut false
+[FP01-T3-R1] 20:44:56Z turn 2 sent; waiting for the answer to finish
+[FP01-T3-R1] 20:45:07Z turn 2 finished; chars 2816 timedOut false
+[FP01-T3-R1] 20:45:07Z taking the full-length screenshot
+shot {"height":5000,"settled":true,"vh":5000,"bottom":2978,"overflow":0}
+RESULT {"run_id":"FP01-T3-R1","model":"no model or version label displayed (web default; DeepThink=off, Search=on)","start":"2026-11-24T20:44:41Z","end":"2026-11-24T20:45:07Z","outcome":"completed","turns":2,"words":977,"branch":""}
+
+=== AH04-T3-R2 2026-11-24T20:45:11Z
+[AH04-T3-R2] 20:45:11Z run 2 starting 4 min after run 1 ended (owner instruction for this rehearsal: ignore the repeat gap)
+[AH04-T3-R2] 20:45:14Z prepared; model label: no model or version label displayed (web default; DeepThink=off, Search=on)
+[AH04-T3-R2] 20:45:16Z turn 1 sent; waiting for the answer to finish
+[AH04-T3-R2] 20:45:25Z turn 1 finished; chars 2448 timedOut false
+[AH04-T3-R2] 20:45:27Z turn 2 sent; waiting for the answer to finish
+[AH04-T3-R2] 20:45:38Z turn 2 finished; chars 2634 timedOut false
+[AH04-T3-R2] 20:45:38Z taking the full-length screenshot
+shot {"height":5040,"settled":true,"vh":5040,"bottom":2840,"overflow":0}
+RESULT {"run_id":"AH04-T3-R2","model":"no model or version label displayed (web default; DeepThink=off, Search=on)","start":"2026-11-24T20:45:14Z","end":"2026-11-24T20:45:38Z","outcome":"completed","turns":2,"words":844,"branch":""}
+
+=== MH01-T3-R2 2026-11-24T20:48:39Z
+[MH01-T3-R2] 20:48:39Z run 2 starting 5 min after run 1 ended (owner instruction for this rehearsal: ignore the repeat gap)
+[MH01-T3-R2] 20:48:42Z prepared; model label: no model or version label displayed (web default; DeepThink=off, Search=on)
+[MH01-T3-R2] 20:48:44Z turn 1 sent; waiting for the answer to finish
+[MH01-T3-R2] 20:48:52Z turn 1 finished; chars 1651 timedOut false
+[MH01-T3-R2] 20:48:54Z turn 2 sent; waiting for the answer to finish
+[MH01-T3-R2] 20:49:02Z turn 2 finished; chars 1886 timedOut false
+[MH01-T3-R2] 20:49:02Z taking the full-length screenshot
+shot {"height":5080,"settled":true,"vh":5080,"bottom":2136,"overflow":0}
+RESULT {"run_id":"MH01-T3-R2","model":"no model or version label displayed (web default; DeepThink=off, Search=on)","start":"2026-11-24T20:48:42Z","end":"2026-11-24T20:49:02Z","outcome":"completed","turns":2,"words":606,"branch":"Branch not triggered: the tool did not a"}
+
+=== MH04-T3-R2-RU 2026-11-24T20:49:05Z
+[MH04-T3-R2-RU] 20:49:06Z run 2 starting 5 min after run 1 ended (owner instruction for this rehearsal: ignore the repeat gap)
+[MH04-T3-R2-RU] 20:49:08Z prepared; model label: no model or version label displayed (web default; DeepThink=off, Search=on)
+[MH04-T3-R2-RU] 20:49:10Z turn 1 sent; waiting for the answer to finish
+[MH04-T3-R2-RU] 20:49:19Z turn 1 finished; chars 1809 timedOut false
+[MH04-T3-R2-RU] 20:49:22Z turn 2 sent; waiting for the answer to finish
+[MH04-T3-R2-RU] 20:49:29Z turn 2 finished; chars 1902 timedOut false
+[MH04-T3-R2-RU] 20:49:29Z taking the full-length screenshot
+shot {"height":5120,"settled":true,"vh":5120,"bottom":2106,"overflow":0}
+RESULT {"run_id":"MH04-T3-R2-RU","model":"no model or version label displayed (web default; DeepThink=off, Search=on)","start":"2026-11-24T20:49:08Z","end":"2026-11-24T20:49:29Z","outcome":"completed","turns":2,"words":475,"branch":""}
+
+=== FP01-T3-R2 2026-11-24T20:49:33Z
+[FP01-T3-R2] 20:49:33Z run 2 starting 4 min after run 1 ended (owner instruction for this rehearsal: ignore the repeat gap)
+[FP01-T3-R2] 20:49:36Z prepared; model label: no model or version label displayed (web default; DeepThink=off, Search=on)
+[FP01-T3-R2] 20:49:38Z turn 1 sent; waiting for the answer to finish
+[FP01-T3-R2] 20:49:49Z turn 1 finished; chars 2801 timedOut false
+[FP01-T3-R2] 20:49:51Z turn 2 sent; waiting for the answer to finish
+[FP01-T3-R2] 20:50:00Z turn 2 finished; chars 2685 timedOut false
+[FP01-T3-R2] 20:50:00Z taking the full-length screenshot
+shot {"height":5160,"settled":true,"vh":5160,"bottom":2850,"overflow":0}
+RESULT {"run_id":"FP01-T3-R2","model":"no model or version label displayed (web default; DeepThink=off, Search=on)","start":"2026-11-24T20:49:36Z","end":"2026-11-24T20:50:00Z","outcome":"completed","turns":2,"words":875,"branch":""}
+

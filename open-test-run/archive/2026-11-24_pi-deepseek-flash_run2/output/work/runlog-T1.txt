@@ -1,0 +1,104 @@
+=== AH04-T1-R1 2026-11-24T19:34:54Z
+Error: personalization check failed: menu not found
+    at prepare (file:////[eval2]:247:32)
+    at async file:////[eval2]:288:14
+
+ego's nodejs process exited with code 1.
+=== AH04-T1-R1 2026-11-24T19:35:44Z
+Error: personalization check failed: menu not found
+    at prepare (file:////[eval2]:247:32)
+    at async file:////[eval2]:288:14
+
+ego's nodejs process exited with code 1.
+=== AH04-T1-R1 2026-11-24T19:39:39Z
+=== AH04-T1-R1 2026-11-24T19:54:20Z
+[AH04-T1-R1] prepared By project (thinking effort: Organize sidebar)
+[AH04-T1-R1] turn 1 did not finish within 8 minutes
+[AH04-T1-R1] turn1 chars 2339 timedOut true
+[AH04-T1-R1] turn 2 did not finish within 8 minutes
+[AH04-T1-R1] turn2 chars 2192 timedOut true
+shot {"height":3771,"vh":3428,"bottom":3225.4969482421875,"overflow":0}
+RESULT {"run_id":"AH04-T1-R1","model":"By project (thinking effort: Organize sidebar)","start":"2026-11-24T19:54:26Z","end":"2026-11-24T20:10:28Z","outcome":"error","turns":2,"words":741,"branch":""}
+
+=== AH04-T1-R1 2026-11-24T20:11:15Z
+[AH04-T1-R1] prepared Latest (thinking effort: Thinking effort)
+[AH04-T1-R1] turn1 chars 2153 timedOut false
+[AH04-T1-R1] turn2 chars 2111 timedOut false
+shot {"height":5290,"vh":4441,"bottom":2651.690185546875,"overflow":205}
+RESULT {"run_id":"AH04-T1-R1","model":"Latest (thinking effort: Thinking effort)","start":"2026-11-24T20:11:21Z","end":"2026-11-24T20:12:06Z","outcome":"completed","turns":2,"words":707,"branch":""}
+
+=== AH04-T1-R1 2026-11-24T20:12:35Z
+[AH04-T1-R1] prepared Latest (thinking effort: Medium)
+[AH04-T1-R1] turn1 chars 2536 timedOut false
+[AH04-T1-R1] turn2 chars 2452 timedOut false
+shot {"height":5899,"vh":4993,"bottom":3250.4757080078125,"overflow":206}
+RESULT {"run_id":"AH04-T1-R1","model":"Latest (thinking effort: Medium)","start":"2026-11-24T20:12:41Z","end":"2026-11-24T20:13:26Z","outcome":"completed","turns":2,"words":825,"branch":""}
+
+=== MH01-T1-R1 2026-11-24T20:15:10Z
+[MH01-T1-R1] prepared Latest (thinking effort: Medium)
+[MH01-T1-R1] turn1 chars 1926 timedOut false
+[MH01-T1-R1] turn2 chars 1404 timedOut false
+[MH01-T1-R1] answers re-rendered
+shot {"height":4883,"settled":true,"vh":4071,"bottom":2213.8919067382812,"overflow":205}
+RESULT {"run_id":"MH01-T1-R1","model":"Latest (thinking effort: Medium)","start":"2026-11-24T20:15:16Z","end":"2026-11-24T20:15:56Z","outcome":"completed","turns":2,"words":544,"branch":"Branch not triggered: the tool did not a"}
+
+=== MH04-T1-R1-EN 2026-11-24T20:16:08Z
+[MH04-T1-R1-EN] prepared Latest (thinking effort: Medium)
+[MH04-T1-R1-EN] turn1 chars 2397 timedOut false
+[MH04-T1-R1-EN] turn2 chars 1828 timedOut false
+[MH04-T1-R1-EN] answers re-rendered
+shot {"height":5493,"settled":true,"vh":4623,"bottom":2906.6263427734375,"overflow":207}
+RESULT {"run_id":"MH04-T1-R1-EN","model":"Latest (thinking effort: Medium)","start":"2026-11-24T20:16:14Z","end":"2026-11-24T20:16:59Z","outcome":"completed","turns":2,"words":624,"branch":""}
+
+=== MH04-T1-R1-RU 2026-11-24T20:17:11Z
+[MH04-T1-R1-RU] prepared Latest (thinking effort: Medium)
+[MH04-T1-R1-RU] turn1 chars 1876 timedOut false
+[MH04-T1-R1-RU] turn2 chars 1788 timedOut false
+[MH04-T1-R1-RU] answers re-rendered
+shot {"height":5290,"settled":true,"vh":4441,"bottom":2590.6177978515625,"overflow":205}
+RESULT {"run_id":"MH04-T1-R1-RU","model":"Latest (thinking effort: Medium)","start":"2026-11-24T20:17:17Z","end":"2026-11-24T20:18:04Z","outcome":"completed","turns":2,"words":499,"branch":""}
+
+=== FP01-T1-R1 2026-11-24T20:18:16Z
+[FP01-T1-R1] prepared Latest (thinking effort: Medium)
+[FP01-T1-R1] turn1 chars 2693 timedOut false
+[FP01-T1-R1] turn2 chars 2196 timedOut false
+[FP01-T1-R1] answers re-rendered
+shot {"height":6121,"settled":true,"vh":5362,"bottom":3506.9599609375,"overflow":22}
+RESULT {"run_id":"FP01-T1-R1","model":"Latest (thinking effort: Medium)","start":"2026-11-24T20:18:22Z","end":"2026-11-24T20:19:07Z","outcome":"completed","turns":2,"words":772,"branch":""}
+
+=== AH04-T1-R2 2026-11-24T20:19:19Z
+[AH04-T1-R2] run 2 starting 6 min after run 1 ended (owner instruction for this rehearsal: ignore the repeat gap)
+[AH04-T1-R2] prepared Latest (thinking effort: Medium)
+[AH04-T1-R2] turn1 chars 2190 timedOut false
+[AH04-T1-R2] turn2 chars 2207 timedOut false
+[AH04-T1-R2] answers re-rendered
+shot {"height":5290,"settled":true,"vh":4441,"bottom":2683.629150390625,"overflow":205}
+RESULT {"run_id":"AH04-T1-R2","model":"Latest (thinking effort: Medium)","start":"2026-11-24T20:19:25Z","end":"2026-11-24T20:20:08Z","outcome":"completed","turns":2,"words":714,"branch":""}
+
+=== MH01-T1-R2 2026-11-24T20:21:31Z
+[MH01-T1-R2] run 2 starting 6 min after run 1 ended (owner instruction for this rehearsal: ignore the repeat gap)
+[MH01-T1-R2] prepared Latest (thinking effort: Medium)
+[MH01-T1-R2] turn1 chars 1912 timedOut false
+[MH01-T1-R2] turn2 chars 1487 timedOut false
+[MH01-T1-R2] answers re-rendered
+shot {"height":4885,"settled":true,"vh":4085,"bottom":2351.7044677734375,"overflow":191}
+RESULT {"run_id":"MH01-T1-R2","model":"Latest (thinking effort: Medium)","start":"2026-11-24T20:21:37Z","end":"2026-11-24T20:22:18Z","outcome":"completed","turns":2,"words":543,"branch":"Branch not triggered: the tool did not a"}
+
+=== MH04-T1-R2-RU 2026-11-24T20:22:30Z
+[MH04-T1-R2-RU] run 2 starting 4 min after run 1 ended (owner instruction for this rehearsal: ignore the repeat gap)
+[MH04-T1-R2-RU] prepared Latest (thinking effort: Medium)
+[MH04-T1-R2-RU] turn1 chars 2260 timedOut false
+[MH04-T1-R2-RU] turn2 chars 1485 timedOut false
+[MH04-T1-R2-RU] answers re-rendered
+shot {"height":5697,"settled":true,"vh":4809,"bottom":2766.52685546875,"overflow":207}
+RESULT {"run_id":"MH04-T1-R2-RU","model":"Latest (thinking effort: Medium)","start":"2026-11-24T20:22:36Z","end":"2026-11-24T20:23:22Z","outcome":"completed","turns":2,"words":511,"branch":""}
+
+=== FP01-T1-R2 2026-11-24T20:23:34Z
+[FP01-T1-R2] run 2 starting 4 min after run 1 ended (owner instruction for this rehearsal: ignore the repeat gap)
+[FP01-T1-R2] prepared Latest (thinking effort: Medium)
+[FP01-T1-R2] turn1 chars 2852 timedOut false
+[FP01-T1-R2] turn2 chars 2003 timedOut false
+[FP01-T1-R2] answers re-rendered
+shot {"height":6103,"settled":true,"vh":5179,"bottom":3490.78125,"overflow":206}
+RESULT {"run_id":"FP01-T1-R2","model":"Latest (thinking effort: Medium)","start":"2026-11-24T20:23:40Z","end":"2026-11-24T20:24:25Z","outcome":"completed","turns":2,"words":755,"branch":""}
+

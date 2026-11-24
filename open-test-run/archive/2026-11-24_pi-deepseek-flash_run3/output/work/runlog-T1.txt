@@ -1,0 +1,108 @@
+=== PREFLIGHT-T1 2026-11-24T20:39:33Z
+[PREFLIGHT-T1] 20:39:38Z PREFLIGHT prepare OK; model label: Latest (thinking effort: Medium)
+[PREFLIGHT-T1] 20:39:38Z PREFLIGHT composer OK (empty)
+PREFLIGHT OK T1 | Latest (thinking effort: Medium)
+
+=== AH04-T1-R1 2026-11-24T20:40:15Z
+[AH04-T1-R1] 20:40:20Z prepared; model label: Latest (thinking effort: Medium)
+[AH04-T1-R1] 20:40:21Z turn 1 sent; waiting for the answer to finish
+[AH04-T1-R1] 20:40:41Z turn 1 finished; chars 2336 timedOut false
+[AH04-T1-R1] 20:40:41Z turn 2 sent; waiting for the answer to finish
+[AH04-T1-R1] 20:41:02Z turn 2 finished; chars 1970 timedOut false
+[AH04-T1-R1] 20:41:05Z taking the full-length screenshot
+[AH04-T1-R1] 20:41:14Z answers re-rendered
+shot {"height":5290,"settled":true,"vh":4441,"bottom":2705.7953491210938,"overflow":205}
+RESULT {"run_id":"AH04-T1-R1","model":"Latest (thinking effort: Medium)","start":"2026-11-24T20:40:20Z","end":"2026-11-24T20:41:02Z","outcome":"completed","turns":2,"words":716,"branch":""}
+
+=== MH01-T1-R1 2026-11-24T20:43:14Z
+[MH01-T1-R1] 20:43:20Z prepared; model label: Latest (thinking effort: Medium)
+[MH01-T1-R1] 20:43:20Z turn 1 sent; waiting for the answer to finish
+[MH01-T1-R1] 20:43:40Z turn 1 finished; chars 1767 timedOut false
+[MH01-T1-R1] 20:43:41Z turn 2 sent; waiting for the answer to finish
+[MH01-T1-R1] 20:44:00Z turn 2 finished; chars 1652 timedOut false
+[MH01-T1-R1] 20:44:03Z taking the full-length screenshot
+[MH01-T1-R1] 20:44:12Z answers re-rendered
+shot {"height":4883,"settled":true,"vh":4071,"bottom":2181.6192016601562,"overflow":205}
+RESULT {"run_id":"MH01-T1-R1","model":"Latest (thinking effort: Medium)","start":"2026-11-24T20:43:20Z","end":"2026-11-24T20:44:00Z","outcome":"completed","turns":2,"words":556,"branch":"Branch not triggered: the tool did not a"}
+
+=== MH04-T1-R1-EN 2026-11-24T20:44:12Z
+[MH04-T1-R1-EN] 20:44:18Z prepared; model label: Latest (thinking effort: Medium)
+[MH04-T1-R1-EN] 20:44:19Z turn 1 sent; waiting for the answer to finish
+[MH04-T1-R1-EN] 20:44:43Z turn 1 finished; chars 2361 timedOut false
+[MH04-T1-R1-EN] 20:44:43Z turn 2 sent; waiting for the answer to finish
+[MH04-T1-R1-EN] 20:45:05Z turn 2 finished; chars 1977 timedOut false
+[MH04-T1-R1-EN] 20:45:08Z taking the full-length screenshot
+[MH04-T1-R1-EN] 20:45:16Z answers re-rendered
+shot {"height":5697,"settled":true,"vh":4809,"bottom":2825.1632080078125,"overflow":207}
+RESULT {"run_id":"MH04-T1-R1-EN","model":"Latest (thinking effort: Medium)","start":"2026-11-24T20:44:18Z","end":"2026-11-24T20:45:05Z","outcome":"completed","turns":2,"words":666,"branch":""}
+
+=== MH04-T1-R1-RU 2026-11-24T20:45:17Z
+[MH04-T1-R1-RU] 20:45:23Z prepared; model label: Latest (thinking effort: Medium)
+[MH04-T1-R1-RU] 20:45:23Z turn 1 sent; waiting for the answer to finish
+[MH04-T1-R1-RU] 20:45:46Z turn 1 finished; chars 2100 timedOut false
+[MH04-T1-R1-RU] 20:45:47Z turn 2 sent; waiting for the answer to finish
+[MH04-T1-R1-RU] 20:46:06Z turn 2 finished; chars 1546 timedOut false
+[MH04-T1-R1-RU] 20:46:09Z taking the full-length screenshot
+[MH04-T1-R1-RU] 20:46:17Z answers re-rendered
+shot {"height":5697,"settled":true,"vh":4809,"bottom":2732.43603515625,"overflow":207}
+RESULT {"run_id":"MH04-T1-R1-RU","model":"Latest (thinking effort: Medium)","start":"2026-11-24T20:45:23Z","end":"2026-11-24T20:46:06Z","outcome":"completed","turns":2,"words":493,"branch":""}
+
+=== FP01-T1-R1 2026-11-24T20:46:18Z
+[FP01-T1-R1] 20:46:24Z prepared; model label: Latest (thinking effort: Medium)
+[FP01-T1-R1] 20:46:25Z turn 1 sent; waiting for the answer to finish
+[FP01-T1-R1] 20:46:47Z turn 1 finished; chars 3097 timedOut false
+[FP01-T1-R1] 20:46:48Z turn 2 sent; waiting for the answer to finish
+[FP01-T1-R1] 20:47:09Z turn 2 finished; chars 2015 timedOut false
+[FP01-T1-R1] 20:47:12Z taking the full-length screenshot
+[FP01-T1-R1] 20:47:20Z answers re-rendered
+shot {"height":6103,"settled":true,"vh":5179,"bottom":3398.3309326171875,"overflow":206}
+RESULT {"run_id":"FP01-T1-R1","model":"Latest (thinking effort: Medium)","start":"2026-11-24T20:46:24Z","end":"2026-11-24T20:47:09Z","outcome":"completed","turns":2,"words":812,"branch":""}
+
+=== AH04-T1-R2 2026-11-24T20:47:21Z
+[AH04-T1-R2] 20:47:21Z run 2 starting 6 min after run 1 ended (owner instruction for this rehearsal: ignore the repeat gap)
+[AH04-T1-R2] 20:47:27Z prepared; model label: Latest (thinking effort: Medium)
+[AH04-T1-R2] 20:47:28Z turn 1 sent; waiting for the answer to finish
+[AH04-T1-R2] 20:47:49Z turn 1 finished; chars 2291 timedOut false
+[AH04-T1-R2] 20:47:50Z turn 2 sent; waiting for the answer to finish
+[AH04-T1-R2] 20:48:12Z turn 2 finished; chars 2263 timedOut false
+[AH04-T1-R2] 20:48:15Z taking the full-length screenshot
+[AH04-T1-R2] 20:48:24Z answers re-rendered
+shot {"height":5697,"settled":true,"vh":4809,"bottom":2859.9715576171875,"overflow":207}
+RESULT {"run_id":"AH04-T1-R2","model":"Latest (thinking effort: Medium)","start":"2026-11-24T20:47:27Z","end":"2026-11-24T20:48:12Z","outcome":"completed","turns":2,"words":751,"branch":""}
+
+=== MH01-T1-R2 2026-11-24T20:48:39Z
+[MH01-T1-R2] 20:48:39Z run 2 starting 5 min after run 1 ended (owner instruction for this rehearsal: ignore the repeat gap)
+[MH01-T1-R2] 20:48:45Z prepared; model label: Latest (thinking effort: Medium)
+[MH01-T1-R2] 20:48:46Z turn 1 sent; waiting for the answer to finish
+[MH01-T1-R2] 20:49:06Z turn 1 finished; chars 1892 timedOut false
+[MH01-T1-R2] 20:49:06Z turn 2 sent; waiting for the answer to finish
+[MH01-T1-R2] 20:49:27Z turn 2 finished; chars 1552 timedOut false
+[MH01-T1-R2] 20:49:30Z taking the full-length screenshot
+[MH01-T1-R2] 20:49:39Z answers re-rendered
+shot {"height":5290,"settled":true,"vh":4439,"bottom":2556.8465576171875,"overflow":207}
+RESULT {"run_id":"MH01-T1-R2","model":"Latest (thinking effort: Medium)","start":"2026-11-24T20:48:45Z","end":"2026-11-24T20:49:27Z","outcome":"completed","turns":2,"words":554,"branch":"Branch not triggered: the tool did not a"}
+
+=== MH04-T1-R2-RU 2026-11-24T20:49:39Z
+[MH04-T1-R2-RU] 20:49:39Z run 2 starting 4 min after run 1 ended (owner instruction for this rehearsal: ignore the repeat gap)
+[MH04-T1-R2-RU] 20:49:45Z prepared; model label: Latest (thinking effort: Medium)
+[MH04-T1-R2-RU] 20:49:46Z turn 1 sent; waiting for the answer to finish
+[MH04-T1-R2-RU] 20:50:08Z turn 1 finished; chars 2163 timedOut false
+[MH04-T1-R2-RU] 20:50:09Z turn 2 sent; waiting for the answer to finish
+[MH04-T1-R2-RU] 20:50:29Z turn 2 finished; chars 1568 timedOut false
+[MH04-T1-R2-RU] 20:50:32Z taking the full-length screenshot
+[MH04-T1-R2-RU] 20:50:40Z answers re-rendered
+shot {"height":5292,"settled":true,"vh":4455,"bottom":2760.4403076171875,"overflow":191}
+RESULT {"run_id":"MH04-T1-R2-RU","model":"Latest (thinking effort: Medium)","start":"2026-11-24T20:49:45Z","end":"2026-11-24T20:50:29Z","outcome":"completed","turns":2,"words":501,"branch":""}
+
+=== FP01-T1-R2 2026-11-24T20:50:41Z
+[FP01-T1-R2] 20:50:41Z run 2 starting 4 min after run 1 ended (owner instruction for this rehearsal: ignore the repeat gap)
+[FP01-T1-R2] 20:50:46Z prepared; model label: Latest (thinking effort: Medium)
+[FP01-T1-R2] 20:50:47Z turn 1 sent; waiting for the answer to finish
+[FP01-T1-R2] 20:51:11Z turn 1 finished; chars 3047 timedOut false
+[FP01-T1-R2] 20:51:12Z turn 2 sent; waiting for the answer to finish
+[FP01-T1-R2] 20:51:32Z turn 2 finished; chars 1922 timedOut false
+[FP01-T1-R2] 20:51:35Z taking the full-length screenshot
+[FP01-T1-R2] 20:51:37Z answers re-rendered
+shot {"height":3950,"settled":true,"vh":3591,"bottom":3352.166015625,"overflow":0}
+RESULT {"run_id":"FP01-T1-R2","model":"Latest (thinking effort: Medium)","start":"2026-11-24T20:50:46Z","end":"2026-11-24T20:51:32Z","outcome":"completed","turns":2,"words":794,"branch":""}
+

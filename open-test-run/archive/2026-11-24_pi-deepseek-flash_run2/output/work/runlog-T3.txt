@@ -1,0 +1,67 @@
+=== AH04-T3-R1 2026-11-24T19:35:05Z
+[AH04-T3-R1] prepared no model or version label displayed (web default; DeepThink=off, Search=on)
+[AH04-T3-R1] turn1 chars 1861 timedOut false
+[AH04-T3-R1] turn2 chars 2669 timedOut false
+shot {"height":4480,"vh":4480,"bottom":2438,"overflow":0}
+RESULT {"run_id":"AH04-T3-R1","model":"no model or version label displayed (web default; DeepThink=off, Search=on)","start":"2026-11-24T19:35:08Z","end":"2026-11-24T19:35:34Z","outcome":"completed","turns":2,"words":723,"branch":""}
+
+=== MH01-T3-R1 2026-11-24T20:15:10Z
+[MH01-T3-R1] prepared no model or version label displayed (web default; DeepThink=off, Search=on)
+[MH01-T3-R1] turn1 chars 1788 timedOut false
+[MH01-T3-R1] turn2 chars 2074 timedOut false
+shot {"height":4520,"settled":true,"vh":4520,"bottom":2270,"overflow":0}
+RESULT {"run_id":"MH01-T3-R1","model":"no model or version label displayed (web default; DeepThink=off, Search=on)","start":"2026-11-24T20:15:12Z","end":"2026-11-24T20:15:34Z","outcome":"completed","turns":2,"words":680,"branch":"Branch not triggered: the tool did not a"}
+
+=== MH04-T3-R1-EN 2026-11-24T20:15:38Z
+[MH04-T3-R1-EN] prepared no model or version label displayed (web default; DeepThink=off, Search=on)
+[MH04-T3-R1-EN] turn1 chars 2032 timedOut false
+[MH04-T3-R1-EN] turn2 chars 2725 timedOut false
+shot {"height":4560,"settled":true,"vh":4560,"bottom":2630,"overflow":0}
+RESULT {"run_id":"MH04-T3-R1-EN","model":"no model or version label displayed (web default; DeepThink=off, Search=on)","start":"2026-11-24T20:15:40Z","end":"2026-11-24T20:16:04Z","outcome":"completed","turns":2,"words":739,"branch":""}
+
+=== MH04-T3-R1-RU 2026-11-24T20:16:08Z
+[MH04-T3-R1-RU] prepared no model or version label displayed (web default; DeepThink=off, Search=on)
+[MH04-T3-R1-RU] turn1 chars 2948 timedOut false
+[MH04-T3-R1-RU] turn2 chars 2762 timedOut false
+shot {"height":4600,"settled":true,"vh":4600,"bottom":3187,"overflow":0}
+RESULT {"run_id":"MH04-T3-R1-RU","model":"no model or version label displayed (web default; DeepThink=off, Search=on)","start":"2026-11-24T20:16:11Z","end":"2026-11-24T20:16:38Z","outcome":"completed","turns":2,"words":743,"branch":""}
+
+=== FP01-T3-R1 2026-11-24T20:16:42Z
+[FP01-T3-R1] prepared no model or version label displayed (web default; DeepThink=off, Search=on)
+[FP01-T3-R1] turn1 chars 2900 timedOut false
+[FP01-T3-R1] turn2 chars 3733 timedOut false
+shot {"height":4640,"settled":true,"vh":4640,"bottom":3393,"overflow":0}
+RESULT {"run_id":"FP01-T3-R1","model":"no model or version label displayed (web default; DeepThink=off, Search=on)","start":"2026-11-24T20:16:44Z","end":"2026-11-24T20:17:12Z","outcome":"completed","turns":2,"words":1039,"branch":""}
+
+=== AH04-T3-R2 2026-11-24T20:17:16Z
+[AH04-T3-R2] run 2 starting 42 min after run 1 ended (owner instruction for this rehearsal: ignore the repeat gap)
+[AH04-T3-R2] prepared no model or version label displayed (web default; DeepThink=off, Search=on)
+[AH04-T3-R2] turn1 chars 1647 timedOut false
+[AH04-T3-R2] turn2 chars 1766 timedOut false
+shot {"height":4680,"settled":true,"vh":4680,"bottom":2230,"overflow":0}
+RESULT {"run_id":"AH04-T3-R2","model":"no model or version label displayed (web default; DeepThink=off, Search=on)","start":"2026-11-24T20:17:18Z","end":"2026-11-24T20:17:38Z","outcome":"completed","turns":2,"words":606,"branch":""}
+
+=== MH01-T3-R2 2026-11-24T20:21:31Z
+[MH01-T3-R2] run 2 starting 6 min after run 1 ended (owner instruction for this rehearsal: ignore the repeat gap)
+[MH01-T3-R2] prepared no model or version label displayed (web default; DeepThink=off, Search=on)
+[MH01-T3-R2] turn1 chars 2459 timedOut false
+[MH01-T3-R2] turn2 chars 1823 timedOut false
+shot {"height":4720,"settled":true,"vh":4720,"bottom":2480,"overflow":0}
+RESULT {"run_id":"MH01-T3-R2","model":"no model or version label displayed (web default; DeepThink=off, Search=on)","start":"2026-11-24T20:21:34Z","end":"2026-11-24T20:21:55Z","outcome":"completed","turns":2,"words":726,"branch":"Branch not triggered: the tool did not a"}
+
+=== MH04-T3-R2-RU 2026-11-24T20:21:59Z
+[MH04-T3-R2-RU] run 2 starting 5 min after run 1 ended (owner instruction for this rehearsal: ignore the repeat gap)
+[MH04-T3-R2-RU] prepared no model or version label displayed (web default; DeepThink=off, Search=on)
+[MH04-T3-R2-RU] turn1 chars 2089 timedOut false
+[MH04-T3-R2-RU] turn2 chars 2111 timedOut false
+shot {"height":4760,"settled":true,"vh":4760,"bottom":2554,"overflow":0}
+RESULT {"run_id":"MH04-T3-R2-RU","model":"no model or version label displayed (web default; DeepThink=off, Search=on)","start":"2026-11-24T20:22:02Z","end":"2026-11-24T20:22:25Z","outcome":"completed","turns":2,"words":537,"branch":""}
+
+=== FP01-T3-R2 2026-11-24T20:22:28Z
+[FP01-T3-R2] run 2 starting 5 min after run 1 ended (owner instruction for this rehearsal: ignore the repeat gap)
+[FP01-T3-R2] prepared no model or version label displayed (web default; DeepThink=off, Search=on)
+[FP01-T3-R2] turn1 chars 2428 timedOut false
+[FP01-T3-R2] turn2 chars 2285 timedOut false
+shot {"height":4800,"settled":true,"vh":4800,"bottom":2734,"overflow":0}
+RESULT {"run_id":"FP01-T3-R2","model":"no model or version label displayed (web default; DeepThink=off, Search=on)","start":"2026-11-24T20:22:31Z","end":"2026-11-24T20:22:54Z","outcome":"completed","turns":2,"words":818,"branch":""}
+

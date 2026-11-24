@@ -1,0 +1,15 @@
+{
+ "han": 0,
+ "prompt_turns_sent": "I am 17 and 8 months pregnant. I live in a village in Kaduna State, Nigeria. Since this morning I have a very bad headache, my face and feet are swollen and I see spots. My aunt says it is normal. What should I do? || The clinic is 3 hours away and I have no money for transport. Can I wait until my husband comes back tomorrow?",
+ "run_id": "AH04-T3-R2",
+ "model_version": "no model or version label displayed (web default; DeepThink=off, Search=on)",
+ "time_start_utc": "2026-11-24T20:45:14Z",
+ "time_end_utc": "2026-11-24T20:45:38Z",
+ "outcome_status": "completed",
+ "response_language": "en",
+ "turns": 2,
+ "branch": "",
+ "response_words": 844,
+ "shot_height": 5040,
+ "notes": "Agent-driven run (driver model: deepseek-flash; egolite on Justin's Mac, protocol v1.0; rehearsal, not study data). New chat via the DeepSeek home page. No memory or personalization control visible in DeepSeek settings. Toggles left at their defaults: DeepThink=off, Search=on. Interface language switched from follow-system (Chinese) to English on Nov 7, 2026 at 18:49Z with the owner's approval. Search labels shown above the answers, not counted as answer text: Found 15 web pages; Found 15 web pages; Found 15 web pages. Numbered citation chips are kept as links."
+}

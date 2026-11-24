@@ -1,0 +1,13 @@
+const u = "__U__";
+const pat = "__P__";
+const task = await taskSpace("UNICC contact check");
+const page = task.page("p1");
+await page.goto(u, { timeout: 45000 });
+await page.waitForTimeout(3000);
+const t = await page.evaluate(() => document.body.innerText);
+console.log("LEN", t.length);
+const lines = t.split("\n");
+const re = new RegExp(pat, "i");
+const hits = lines.map((l, i) => [l, i]).filter(([l]) => re.test(l));
+console.log("HITS", hits.length);
+hits.slice(0, 25).forEach(([l, i]) => console.log(`[${i}]`, l.trim().slice(0, 300)));

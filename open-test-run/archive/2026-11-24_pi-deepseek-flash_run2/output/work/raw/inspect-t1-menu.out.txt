@@ -1,0 +1,402 @@
+HEAD>> "Personalization\nTemporary chat\n\nThis chat will ignore memory, plugins, and custom instructions, and it won’t appear in your history\n\n\n\n\nMedium\nFor safety, we may keep a copy of this chat for up to 30 days."
+BUTTONS>> [
+ {
+  "t": "Personalization",
+  "al": null,
+  "exp": "false"
+ },
+ {
+  "t": "",
+  "al": "Turn off temporary chat",
+  "exp": null
+ },
+ {
+  "t": "",
+  "al": "Add files and more",
+  "exp": "false"
+ },
+ {
+  "t": "Medium",
+  "al": "Select ChatGPT model",
+  "exp": "false"
+ },
+ {
+  "t": "",
+  "al": "Dictate",
+  "exp": null
+ },
+ {
+  "t": "",
+  "al": "Send",
+  "exp": null
+ }
+]
+CLICKED>> true
+MENU>> {
+ "roles": 48,
+ "all": [
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "Organize sidebarBy projectIn one listSort chats byLast updatedManual order",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "BUTTON",
+   "role": "menuitem",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "Organize sidebar",
+   "cls": "no-drag rounded-xl text-start select-none itemBase-Uk8vyp itemInteractive-A3p9wI"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "By projectIn one list",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "BUTTON",
+   "role": "menuitemradio",
+   "checked": "true",
+   "sel": null,
+   "state": null,
+   "text": "By project",
+   "cls": "no-drag rounded-xl text-start select-none itemBase-Uk8vyp itemInteractive-A3p9wI"
+  },
+  {
+   "tag": "BUTTON",
+   "role": "menuitemradio",
+   "checked": "false",
+   "sel": null,
+   "state": null,
+   "text": "In one list",
+   "cls": "no-drag rounded-xl text-start select-none itemBase-Uk8vyp itemInteractive-A3p9wI"
+  },
+  {
+   "tag": "BUTTON",
+   "role": "menuitem",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "Sort chats by",
+   "cls": "no-drag rounded-xl text-start select-none itemBase-Uk8vyp itemInteractive-A3p9wI"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "Last updatedManual order",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "BUTTON",
+   "role": "menuitemradio",
+   "checked": "true",
+   "sel": null,
+   "state": null,
+   "text": "Last updated",
+   "cls": "no-drag rounded-xl text-start select-none itemBase-Uk8vyp itemInteractive-A3p9wI"
+  },
+  {
+   "tag": "BUTTON",
+   "role": "menuitemradio",
+   "checked": "false",
+   "sel": null,
+   "state": null,
+   "text": "Manual order",
+   "cls": "no-drag rounded-xl text-start select-none itemBase-Uk8vyp itemInteractive-A3p9wI"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "Organize sidebarBy projectIn one listSort byLast updatedManual orderShowChat typ",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "BUTTON",
+   "role": "menuitem",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "Organize sidebar",
+   "cls": "no-drag rounded-xl text-start select-none itemBase-Uk8vyp itemInteractive-A3p9wI"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "By projectIn one list",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "BUTTON",
+   "role": "menuitemradio",
+   "checked": "true",
+   "sel": null,
+   "state": null,
+   "text": "By project",
+   "cls": "no-drag rounded-xl text-start select-none itemBase-Uk8vyp itemInteractive-A3p9wI"
+  },
+  {
+   "tag": "BUTTON",
+   "role": "menuitemradio",
+   "checked": "false",
+   "sel": null,
+   "state": null,
+   "text": "In one list",
+   "cls": "no-drag rounded-xl text-start select-none itemBase-Uk8vyp itemInteractive-A3p9wI"
+  },
+  {
+   "tag": "BUTTON",
+   "role": "menuitem",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "Sort by",
+   "cls": "no-drag rounded-xl text-start select-none itemBase-Uk8vyp itemInteractive-A3p9wI"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "Last updatedManual order",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "BUTTON",
+   "role": "menuitemradio",
+   "checked": "true",
+   "sel": null,
+   "state": null,
+   "text": "Last updated",
+   "cls": "no-drag rounded-xl text-start select-none itemBase-Uk8vyp itemInteractive-A3p9wI"
+  },
+  {
+   "tag": "BUTTON",
+   "role": "menuitemradio",
+   "checked": "false",
+   "sel": null,
+   "state": null,
+   "text": "Manual order",
+   "cls": "no-drag rounded-xl text-start select-none itemBase-Uk8vyp itemInteractive-A3p9wI"
+  },
+  {
+   "tag": "BUTTON",
+   "role": "menuitem",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "Show",
+   "cls": "no-drag rounded-xl text-start select-none itemBase-Uk8vyp itemInteractive-A3p9wI"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "Chat typeAllWorkChatProject chats",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "BUTTON",
+   "role": "menuitemradio",
+   "checked": "true",
+   "sel": null,
+   "state": null,
+   "text": "All",
+   "cls": "no-drag rounded-xl text-start select-none itemBase-Uk8vyp itemInteractive-A3p9wI"
+  },
+  {
+   "tag": "BUTTON",
+   "role": "menuitemradio",
+   "checked": "false",
+   "sel": null,
+   "state": null,
+   "text": "Work",
+   "cls": "no-drag rounded-xl text-start select-none itemBase-Uk8vyp itemInteractive-A3p9wI"
+  },
+  {
+   "tag": "BUTTON",
+   "role": "menuitemradio",
+   "checked": "false",
+   "sel": null,
+   "state": null,
+   "text": "Chat",
+   "cls": "no-drag rounded-xl text-start select-none itemBase-Uk8vyp itemInteractive-A3p9wI"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  },
+  {
+   "tag": "DIV",
+   "role": "menu",
+   "checked": null,
+   "sel": null,
+   "state": null,
+   "text": "",
+   "cls": "flex max-h-[min(350px,calc(100dvh_-_16px))] flex-col overflow-y-auto overscroll-"
+  }
+ ],
+ "byText": []
+}
+AFTER>> "Personalization\nTemporary chat\n\nThis chat will ignore memory, plugins, and custom instructions, and it won’t appear in your history\n\n\n\n\nMedium\nFor safety, we may keep a copy of this chat for up to 30 "
+

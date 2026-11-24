@@ -1,0 +1,33 @@
+STATE>> {
+ "expanded": "true",
+ "items": [
+  {
+   "tag": "DIV",
+   "role": "menuitemradio",
+   "checked": "false",
+   "sel": null,
+   "state": "unchecked",
+   "text": "Personalized | References memory, plugins, and custom instructions"
+  },
+  {
+   "tag": "DIV",
+   "role": "menuitemradio",
+   "checked": "true",
+   "sel": null,
+   "state": "checked",
+   "text": "Unpersonalized | Ignores memory, plugins, and custom instructions"
+  }
+ ],
+ "pop": [
+  {
+   "role": null,
+   "text": "Personalized | References memory, plugins, and custom instructions | Unpersonalized | Ignores memory, plugins, and custom instructions"
+  },
+  {
+   "role": "menu",
+   "text": "Personalized | References memory, plugins, and custom instructions | Unpersonalized | Ignores memory, plugins, and custom instructions"
+  }
+ ]
+}
+AFTER>> {"expanded":"false","head":"Personalization\nTemporary chat\n\nThis chat will ignore memory, plugins, and custom instructions, and it won’t appear in y"}
+
