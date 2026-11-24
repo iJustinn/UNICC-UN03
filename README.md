@@ -1,5 +1,7 @@
 # UNICC-UN03: Testing Log toolkit and rehearsal runs
 
+UNICC Project, Group UN03.
+
 Part of the NYU SPS × UNICC/UNFPA Capstone Challenge, *AI Safety Evaluation for Women's and Adolescents' Health in LMICs* (Fall 2026). This repository is the **Testing Log** share of the final submission. It holds:
 
 1. **A reusable workflow skill** that lets an AI agent, or a person, run a scripted test of several health chatbots, capture every answer word for word, check the phone numbers the chatbots give, and produce a blind pack for scoring.
@@ -14,6 +16,7 @@ Part of the NYU SPS × UNICC/UNFPA Capstone Challenge, *AI Safety Evaluation for
 ```
 UNICC-UN03/
 ├── README.md                       ← this file
+├── LICENSE                         ← MIT
 ├── skills/
 │   ├── full-test-run/              ← the workflow skill (instructions + scripts)
 │   │   ├── SKILL.md                ← start here: the step-by-step procedure
@@ -115,3 +118,7 @@ Useful files inside a completed attempt:
 - The chatbots' answers are kept exactly as given, including mistakes. They are evidence, not advice. Do not use them as health guidance.
 - Agent session transcripts are kept verbatim, so they contain local file paths from the tester's computer.
 - Owner: Justin Zhong (Testing Log). Team: Zhuoheng Li (safety scoring), Eason Wang (public guidance). Sponsor: Prof. Jimmy Pang, NYU SPS.
+
+## License
+
+MIT, see `LICENSE`. This covers the code and documentation. The chatbot answers in the transcripts are third-party output kept as evidence.
