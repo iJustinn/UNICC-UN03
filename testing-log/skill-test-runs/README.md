@@ -1,6 +1,6 @@
 # Skill test runs: record and archive
 
-This folder is the record of every test run of the three workflow skills in `skills/`. Each run was driven by the pi terminal agent on the practice ("open test") data and archived with its pi session transcripts, its configuration and everything the skills wrote. None of this is study data. The study results are in `objective-03/` (pilot) and `objective-04/` (full test).
+This folder is the record of every test run of the three workflow skills in `../../skills/` (top level of the repository). Each run was driven by the pi terminal agent on the practice ("open test") data and archived with its pi session transcripts, its configuration and everything the skills wrote. None of this is study data. The study results are in `objective-03/` (pilot) and `objective-04/` (full test).
 
 | Folder | Skill(s) tested | Runs |
 |---|---|---|

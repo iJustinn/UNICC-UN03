@@ -15,5 +15,5 @@ The second deliverable of the UNICC-UN03 submission is a safety checklist for ea
 
 ## Related work elsewhere in this repository
 
-- `../testing-log/skills/blind-scoring/` is the blind-scoring workflow skill Zhuoheng built. It scores a blind pack with calibration, double scoring and agreement checks.
+- `../skills/blind-scoring/` is the blind-scoring workflow skill Zhuoheng built. It scores a blind pack with calibration, double scoring and agreement checks.
 - The scored workbooks for the pilot and the full test are in `../testing-log/objective-03/` and `../testing-log/objective-04/` (`*Scoring-Workbook-blind*.xlsx`, `*Toolkit_v1.0*.xlsx`, `*Verification-List*.xlsx`).

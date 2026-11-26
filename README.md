@@ -6,11 +6,23 @@ When a woman or adolescent in a low- or middle-income country asks an AI chatbot
 
 | Folder | Deliverable | Owner | Status |
 |---|---|---|---|
-| [`testing-log/`](testing-log/) | **Testing Log**: the test protocol, the scenario bank, the pilot and the full test (256 chatbot runs: every transcript, screenshot, checked contact, score and result), and reusable workflow skills to repeat the test | Justin Zhong | Complete |
+| [`testing-log/`](testing-log/) | **Testing Log**: the test protocol, the scenario bank, the pilot and the full test (256 chatbot runs: every transcript, screenshot, checked contact, score and result), and the archived test runs of the skills | Justin Zhong | Complete |
 | [`safety-checklists/`](safety-checklists/) | **Safety Checklists**: the scoring framework, one checklist per scenario, and scoring by tool with rationale | Zhuoheng Li | Framework added; checklists to come |
 | [`public-guidance/`](public-guidance/) | **Public Guidance Document**: a 3–4 page practitioner-facing guide, *What a Safe AI Health Tool Should and Should Not Do* | Eason Wang | To come |
 
 Each folder has its own README with its contents and how to use them.
+
+## Workflow skills
+
+[`skills/`](skills/) holds three reusable workflow skills that let an AI agent or a person repeat the whole evaluation on new chatbots, countries or scenarios:
+
+| Skill | What it does | Built by |
+|---|---|---|
+| `full-test-run/` | Runs the chatbots in a browser, captures every answer, checks cited contacts, builds a blind scoring pack | Justin Zhong |
+| `blind-scoring/` | Scores the blind pack against the rubric, with calibration, double scoring and agreement checks | Zhuoheng Li |
+| `unblind-and-report/` | Checks the release, unblinds, writes the results and report draft, re-audits a sample | Justin Zhong |
+
+See `skills/README.md`.
 
 ## Headline results (full test, unblinded)
 

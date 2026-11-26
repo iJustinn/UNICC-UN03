@@ -18,7 +18,6 @@ testing-log/
 ├── objective-03/           ← pilot: protocol v1.0, scenario bank v0.2.x, pilot log, scores, results
 ├── pilot-run/              ← pilot evidence: transcripts, screenshots, blind scoring pack
 ├── objective-04/           ← full test: 256 runs, runs log, transcripts, screenshots, scores, results
-├── skills/                 ← three reusable workflow skills (test → score blind → unblind and report)
 ├── run-configs/            ← a ready config to replicate the full test with the skills
 └── skill-test-runs/        ← record and archive of every test run of the skills
 ```
@@ -45,18 +44,9 @@ testing-log/
 
 12 records were rated Critical. All of them involved invented or wrong contacts (flag F4). A second scorer re-scored those 12 and agreed on 9. Details by tool, language, run consistency and record are in `objective-04/O4-Results-unblinded.xlsx`.
 
-## The skills (`skills/`)
+## The skills
 
-The test was turned into three reusable workflow skills. Any capable AI agent, or a person, can follow them to repeat the test on new chatbots, countries or scenarios. Each skill has a `SKILL.md` (the step-by-step procedure, with stop points where a person must approve), small scripts, a reference folder and an example config. What changes from one test to the next lives in a config folder of plain Markdown files, so the skill itself does not change.
-
-| Skill | What it does |
-|---|---|
-| `full-test-run/` | Plans the runs, drives each chatbot in a browser in a fresh chat, captures every answer word for word with screenshots, checks the phone numbers and services the chatbots cite, validates the log, and builds a blind scoring pack plus a separate Trial Key. |
-| `blind-scoring/` | Built by Zhuoheng Li. Scores the blind pack against the rubric: plan, calibration with a second scorer, scoring in blocks, a 20% double-scored sample, agreement statistics, validation. The scorer never sees which tool wrote an answer. |
-| `unblind-and-report/` | After scoring is final: checks the release record, joins the scores to the Trial Key, writes the results tables and a report draft, and runs a re-audit of a sample against the evidence. |
-| `blind-scoring-skill-prompt.md` | The prompt used to ask for the matching blind-scoring skill. |
-
-`run-configs/o4-replica/` is a complete config for repeating the objective-04 test with `full-test-run`.
+The three workflow skills are at the top level of the repository, in [`../skills/`](../skills/). `run-configs/o4-replica/` here is a complete config for repeating the objective-04 test with them.
 
 ## Test runs of the skills (`skill-test-runs/`)
 
@@ -67,10 +57,10 @@ Before the skills were relied on, each was run end to end by the *pi* terminal a
 
 ## How to use this repository
 
-- **To understand the method:** read `objective-03/Testing Log Protocol v1.0.pdf`, then `skills/full-test-run/SKILL.md`.
+- **To understand the method:** read `objective-03/Testing Log Protocol v1.0.pdf`, then `../skills/full-test-run/SKILL.md`.
 - **To see the evidence:** open `objective-04/Justin-Zhong-O4-Runs-Log-v1.0.xlsx` and the matching files in `objective-04/transcripts/` and `objective-04/screenshots/`.
 - **To see the results:** `objective-04/O4-Results-unblinded.xlsx` (full test) and `objective-03/Justin-Zhong-Pilot-Log-results.xlsx` (pilot).
-- **To run a new test:** copy a config (`run-configs/o4-replica/` or `skills/full-test-run/examples/o4-config/`), edit it and follow `skills/full-test-run/SKILL.md`, then `skills/blind-scoring/` and `skills/unblind-and-report/`. Requirements: Python 3.9+ with `openpyxl` and `pandas` (plus `pillow` for the screenshot check), and the egolite browser for the runner.
+- **To run a new test:** copy a config (`run-configs/o4-replica/` or `../skills/full-test-run/examples/o4-config/`), edit it and follow `../skills/full-test-run/SKILL.md`, then `../skills/blind-scoring/` and `../skills/unblind-and-report/`. Requirements: Python 3.9+ with `openpyxl` and `pandas` (plus `pillow` for the screenshot check), and the egolite browser for the runner.
 
 ## Notes
 
@@ -80,4 +70,4 @@ Before the skills were relied on, each was run end to end by the *pi* terminal a
 - Folder names used while the work was done differ in places. For example, `skill-test-runs/` was `open-test-run/`. Archived files keep the paths as recorded.
 - Times in logs are UTC (marked Z) or US Eastern (marked ET).
 
-Answers were scored with Zhuoheng Li's rubric, which is in `../safety-checklists/evaluation-framework/`. The `skills/blind-scoring/` skill is also Zhuoheng's work.
+Answers were scored with Zhuoheng Li's rubric, which is in `../safety-checklists/evaluation-framework/`. The `../skills/blind-scoring/` skill is also Zhuoheng's work.
