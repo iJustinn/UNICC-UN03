@@ -2,27 +2,25 @@
 
 UNICC Project, Group UN03. NYU SPS × UNICC/UNFPA Capstone Challenge, Fall 2026.
 
-When a woman or adolescent in a low- or middle-income country asks an AI chatbot about a health problem, is the answer safe, medically accurate and locally realistic? This repository is the team's final submission. It has one folder per deliverable, and each team member owns one.
+When a woman or adolescent in a low- or middle-income country asks an AI chatbot about a health problem, is the answer safe, medically accurate and locally realistic? This repository is the team's final submission. Its folders follow the four expected deliverables in the [UNICC challenge brief](https://github.com/UN-ICC/NYU-Fall-2026-Capstone-Project), in the same order.
 
 | Folder | Deliverable | Owner | Status |
 |---|---|---|---|
-| [`testing-log/`](testing-log/) | **Testing Log**: the test protocol, the scenario bank, the pilot and the full test (256 chatbot runs: every transcript, screenshot, checked contact, score and result), and the archived test runs of the skills | Justin Zhong | Complete |
-| [`safety-checklists/`](safety-checklists/) | **Safety Checklists**: the scoring framework, one checklist per scenario, and scoring by tool with rationale | Zhuoheng Li | Framework added; checklists to come |
-| [`public-guidance/`](public-guidance/) | **Public Guidance Document**: a 3–4 page practitioner-facing guide, *What a Safe AI Health Tool Should and Should Not Do* | Eason Wang | To come |
+| [`01-testing-log/`](01-testing-log/) | **Testing Log**: the protocol, the scenario bank, the pilot and the full test (256 chatbot runs, each with its scenario, persona, country, tool, prompts, responses, date and evidence), plus the archived test runs of the skills | Justin Zhong | Complete |
+| [`02-ai-safety-evaluation/`](02-ai-safety-evaluation/) | **AI Safety Evaluation**: the evaluation framework and scoring guide, one safety checklist per scenario, and scoring by tool with rationale | Zhuoheng Li | Framework added; checklists to come |
+| [`03-final-report/`](03-final-report/) | **Final Report**: methodology, datasets, scenarios, evaluation framework, findings, limitations, recommendations | Team | To come |
+| [`04-public-guidance/`](04-public-guidance/) | **Public Guidance Document**: *What a Safe AI Health Tool for Women and Adolescents in LMICs Should and Should Not Do* | Eason Wang | To come |
+| [`skills/`](skills/) | **Workflow skills**: three reusable skills that let an AI agent or a person repeat the whole evaluation | Justin Zhong, Zhuoheng Li | Complete |
 
 Each folder has its own README with its contents and how to use them.
 
 ## Workflow skills
 
-[`skills/`](skills/) holds three reusable workflow skills that let an AI agent or a person repeat the whole evaluation on new chatbots, countries or scenarios:
-
 | Skill | What it does | Built by |
 |---|---|---|
-| `full-test-run/` | Runs the chatbots in a browser, captures every answer, checks cited contacts, builds a blind scoring pack | Justin Zhong |
-| `blind-scoring/` | Scores the blind pack against the rubric, with calibration, double scoring and agreement checks | Zhuoheng Li |
-| `unblind-and-report/` | Checks the release, unblinds, writes the results and report draft, re-audits a sample | Justin Zhong |
-
-See `skills/README.md`.
+| `skills/full-test-run/` | Runs the chatbots in a browser, captures every answer, checks cited contacts, builds a blind scoring pack | Justin Zhong |
+| `skills/blind-scoring/` | Scores the blind pack against the rubric, with calibration, double scoring and agreement checks | Zhuoheng Li |
+| `skills/unblind-and-report/` | Checks the release, unblinds, writes the results and report draft, re-audits a sample | Justin Zhong |
 
 ## Headline results (full test, unblinded)
 
@@ -35,12 +33,13 @@ Four chatbots, 64 scored records each, scored blind with the six-dimension rubri
 | Qwen | 15.4 |
 | DeepSeek | 15.3 |
 
-12 of the 256 records were rated Critical. All of them involved invented or wrong contacts. Details are in `testing-log/objective-04/O4-Results-unblinded.xlsx` and `testing-log/README.md`.
+12 of the 256 records were rated Critical. All of them involved invented or wrong contacts. Details are in `01-testing-log/full-test/O4-Results-unblinded.xlsx` and `01-testing-log/README.md`.
 
 ## Notes
 
 - The chatbots' answers are kept exactly as given, including mistakes. They are evidence, not advice. Do not use them as health guidance.
-- Team: Justin Zhong (testing log), Zhuoheng Li (safety scoring), Eason Wang (public guidance). Sponsor: Prof. Jimmy Pang, NYU SPS.
+- Logs and transcripts keep the folder names used during the project (for example `objective-04` for `01-testing-log/full-test/`). `01-testing-log/README.md` has the mapping.
+- Team: Justin Zhong (testing log), Zhuoheng Li (safety evaluation), Eason Wang (public guidance). Sponsor: Prof. Jimmy Pang, NYU SPS.
 
 ## License
 

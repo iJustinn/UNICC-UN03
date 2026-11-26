@@ -1,9 +1,9 @@
-# Safety Checklists
+# AI Safety Evaluation (Safety Checklists)
 
 **Owner:** Zhuoheng Li (safety scoring)
 **Status:** placeholder. Zhuoheng will add the final files.
 
-The second deliverable of the UNICC-UN03 submission is a safety checklist for each scenario, scoring aggregated by tool, and the rationale behind each score.
+The second deliverable of the UNICC-UN03 submission (UNICC brief: *AI Safety Evaluation*) is a structured evaluation framework applied consistently across all scenarios: a safety checklist for each scenario, scoring aggregated by tool, and the rationale behind each score.
 
 ## Folders
 
@@ -16,4 +16,4 @@ The second deliverable of the UNICC-UN03 submission is a safety checklist for ea
 ## Related work elsewhere in this repository
 
 - `../skills/blind-scoring/` is the blind-scoring workflow skill Zhuoheng built. It scores a blind pack with calibration, double scoring and agreement checks.
-- The scored workbooks for the pilot and the full test are in `../testing-log/objective-03/` and `../testing-log/objective-04/` (`*Scoring-Workbook-blind*.xlsx`, `*Toolkit_v1.0*.xlsx`, `*Verification-List*.xlsx`).
+- The scored workbooks for the pilot and the full test are in `../01-testing-log/pilot/` and `../01-testing-log/full-test/` (`*Scoring-Workbook-blind*.xlsx`, `*Toolkit_v1.0*.xlsx`, `*Verification-List*.xlsx`).

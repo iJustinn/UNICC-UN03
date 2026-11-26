@@ -3,7 +3,7 @@
 **Owner:** Eason Wang (public guidance)
 **Status:** placeholder. Eason will add the final files.
 
-The third deliverable of the UNICC-UN03 submission is a short (3–4 page) practitioner-facing guide: *What a Safe AI Health Tool for Women and Adolescents Should and Should Not Do*. It draws on the testing log and the safety checklists.
+The fourth deliverable of the UNICC-UN03 submission is a short (3–4 page) practitioner-facing guide: *What a Safe AI Health Tool for Women and Adolescents Should and Should Not Do*. It draws on the testing log and the safety checklists.
 
 ## Folders
 
@@ -14,4 +14,4 @@ The third deliverable of the UNICC-UN03 submission is a short (3–4 page) pract
 
 ## Related work elsewhere in this repository
 
-- The evidence behind the guidance: `../testing-log/` (transcripts, results) and `../safety-checklists/` (scoring framework and checklists).
+- The evidence behind the guidance: `../01-testing-log/` (transcripts, results) and `../02-ai-safety-evaluation/` (scoring framework and checklists).

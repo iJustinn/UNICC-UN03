@@ -11,8 +11,8 @@ Each skill has a `SKILL.md` (the step-by-step procedure, with stop points where 
 | `unblind-and-report/` | After scoring is final: checks the release record, joins the scores to the Trial Key, writes the results tables and a report draft, and runs a re-audit of a sample against the evidence. |
 | `blind-scoring-skill-prompt.md` | The prompt used to ask for the matching blind-scoring skill. |
 
-`../testing-log/run-configs/o4-replica/` is a complete config for repeating the objective-04 test with `full-test-run`.
+`../01-testing-log/run-configs/o4-replica/` is a complete config for repeating the full test with `full-test-run`.
 
-Every skill was test-run end to end before use. The runs are archived in `../testing-log/skill-test-runs/`.
+Every skill was test-run end to end before use. The runs are archived in `../01-testing-log/skill-test-runs/`.
 
 Requirements: Python 3.9+ with `openpyxl` and `pandas` (plus `pillow` for the screenshot check), and the egolite browser for the `full-test-run` runner.
