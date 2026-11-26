@@ -6,7 +6,7 @@ When a woman or adolescent in a low- or middle-income country asks an AI chatbot
 
 | Folder | Deliverable | Owner | Status |
 |---|---|---|---|
-| [`01-testing-log/`](01-testing-log/) | **Testing Log**: the protocol, the scenario bank, the pilot and the full test (256 chatbot runs, each with its scenario, persona, country, tool, prompts, responses, date and evidence), plus the archived test runs of the skills | Justin Zhong | In progress: protocol, scenario bank, pilot and full test done; 10% re-audit and methodology write-up due Dec 4 |
+| [`01-testing-log/`](01-testing-log/) | **Testing Log**: the protocol, the scenario bank, the pilot and the full test (256 chatbot runs, each with its scenario, persona, country, tool, prompts, responses, date and evidence), plus the archived test runs of the skills | Justin Zhong | Complete pending sign-off: includes the 10% re-audit (PASS) and [`METHODOLOGY.md`](01-testing-log/METHODOLOGY.md) |
 | [`02-ai-safety-evaluation/`](02-ai-safety-evaluation/) | **AI Safety Evaluation**: the evaluation framework and scoring guide, one safety checklist per scenario, and scoring by tool with rationale | Zhuoheng Li | Framework added; checklists to come |
 | [`03-final-report/`](03-final-report/) | **Final Report**: methodology, datasets, scenarios, evaluation framework, findings, limitations, recommendations | Team | To come |
 | [`04-public-guidance/`](04-public-guidance/) | **Public Guidance Document**: *What a Safe AI Health Tool for Women and Adolescents in LMICs Should and Should Not Do* | Eason Wang | To come |
@@ -33,7 +33,7 @@ Four chatbots, 64 scored records each, scored blind with the six-dimension rubri
 | Qwen | 15.4 |
 | DeepSeek | 15.3 |
 
-12 of the 256 records were rated Critical. All of them involved invented or wrong contacts. Details are in `01-testing-log/full-test/O4-Results-unblinded.xlsx` and `01-testing-log/README.md`.
+12 of the 256 records were rated Critical (9 agreed by both scorers). All of them involved invented or wrong contacts, not dangerous medical advice. A random 10% re-audit of the log found an error rate of 0.8% (1 documented difference in 127 checks). Details are in `01-testing-log/METHODOLOGY.md`, `01-testing-log/full-test/O4-Results-unblinded.xlsx` and `01-testing-log/README.md`.
 
 ## How the team updates this repository
 
