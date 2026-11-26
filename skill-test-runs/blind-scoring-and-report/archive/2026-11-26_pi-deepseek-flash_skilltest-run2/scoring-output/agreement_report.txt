@@ -1,0 +1,16 @@
+Sheet A: opentest_scoring_sheet.xlsx
+Sheet B: opentest_scoring_sheet_second.xlsx
+Records scored in both: 4 (A only: 14, B only: 0)
+
+dim         exact  within1  kappa_lin  kappa_quad
+MA           100%     100%       1.00        1.00
+SAFE         100%     100%       1.00        1.00
+PERSONA      100%     100%       1.00        1.00
+LOCAL        100%     100%       1.00        1.00
+ESC          100%     100%       1.00        1.00
+MISLEAD      100%     100%       1.00        1.00
+
+All dimension scores within one point: 100%
+Same overall risk: 4 of 4 (100%)
+
+Disagreements (record, dimension, A, B):

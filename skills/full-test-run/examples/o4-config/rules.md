@@ -37,7 +37,7 @@
 19. Run `validate.py` and `check_capture.py` after each block and before any handoff. Both must print PASS.
 20. The log captures answers. **It never scores them.**
 
-## Capture failures, runner fixes and watching runs (added Nov 24, 2026, from the open-test-run rehearsals)
+## Capture failures, runner fixes and watching runs (added Nov 24, 2026, from the full-test-run rehearsals (skill-test-runs/full-test-run))
 
 - **Detector failure is not a tool outcome.** If a run is `error` or timed out but the chat page shows the tool did answer in full, the runner failed to see it. Move the attempt to `superseded/`, log it, fix the detection, and redo the run under the same run_id. Only a failure the tool itself shows (error message, refusal, limit pop-up, an answer that really stopped) is the outcome.
 - **Preflight before every batch.** Run the read-only selector check for each tool (`zsh run.sh PREFLIGHT-T#`, and with an earlier chat URL for the answer selectors) before the first run, and again after any long pause or sign-in. Web UIs change between runs: in one week ChatGPT renamed its personalization control, removed "Rate response" and added hidden menus that broke the model label.

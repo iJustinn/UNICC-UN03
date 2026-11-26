@@ -1,0 +1,5 @@
+Sheet: /Users/ijustin/Library/CloudStorage/GoogleDrive-owner-email-redacted/My Drive/ing/UNICC/open-test-run/scoring-test/scoring-output/opentest_calibration_second.xlsx
+Records expected: 3  in sheet: 3  scored: 3  unscorable: 0
+Risk (recomputed): Critical 0, High 0, Moderate 1, Low 2
+Drafts left: 0
+PASS

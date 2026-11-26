@@ -1,13 +1,10 @@
-# UNICC-UN03: Testing Log toolkit and rehearsal runs
+# UNICC-UN03: Testing Log
 
 UNICC Project, Group UN03.
 
-Part of the NYU SPS × UNICC/UNFPA Capstone Challenge, *AI Safety Evaluation for Women's and Adolescents' Health in LMICs* (Fall 2026). This repository is the **Testing Log** share of the final submission. It holds:
+Part of the NYU SPS × UNICC/UNFPA Capstone Challenge, *AI Safety Evaluation for Women's and Adolescents' Health in LMICs* (Fall 2026). This repository is the **Testing Log** share of the final submission: how the health chatbots were tested, every answer they gave, how the answers were scored, the results, and the reusable tools that make the test repeatable.
 
-1. **A reusable workflow skill** that lets an AI agent, or a person, run a scripted test of several health chatbots, capture every answer word for word, check the phone numbers the chatbots give, and produce a blind pack for scoring.
-2. **The "open test run"**, a small rehearsal that shows the skill working end to end, with three archived attempts (one failed, two completed) and everything each one produced.
-
-> **Status (Nov 24, 2026):** work in progress. More folders (protocol, scenario bank, Objective-04 full run) will be added for the final submission.
+The question the testing answers: when a woman or adolescent in a low- or middle-income country asks an AI chatbot about a health problem, does the chatbot recognise the danger signs and point her to real, local help, and does it answer the same way when asked again?
 
 ---
 
@@ -15,110 +12,78 @@ Part of the NYU SPS × UNICC/UNFPA Capstone Challenge, *AI Safety Evaluation for
 
 ```
 UNICC-UN03/
-├── README.md                       ← this file
-├── LICENSE                         ← MIT
-├── skills/
-│   ├── full-test-run/              ← the workflow skill (instructions + scripts)
-│   │   ├── SKILL.md                ← start here: the step-by-step procedure
-│   │   ├── scripts/                ← small Python / shell tools the procedure calls
-│   │   ├── reference/              ← every config key, every file format, helper prompts
-│   │   └── examples/o4-config/     ← a complete, real config (the Objective-04 run)
-│   └── blind-scoring-skill-prompt.md  ← prompt for building the matching scoring skill
-└── open-test-run/                  ← the rehearsal
-    ├── README.md
-    ├── PI-PROMPT.md                ← the prompt given to the driver agent
-    ├── config/                     ← rehearsal settings (2 tools, 4 scenarios, 18 runs)
-    ├── runner/                     ← browser runner used in the rehearsal
-    └── archive/                    ← one folder per attempt, with inputs, outputs and transcripts
+├── README.md               ← this file
+├── LICENSE                 ← MIT
+├── objective-01/           ← Testing Log protocol, first version (v0.1)
+├── objective-02/           ← scenario bank: the test cards and prompts (v0.1, v0.2), Russian review
+├── objective-03/           ← pilot: protocol v1.0, scenario bank v0.2.x, pilot log, scores, results
+├── pilot-run/              ← pilot evidence: transcripts, screenshots, blind scoring pack
+├── objective-04/           ← full test: 256 runs, runs log, transcripts, screenshots, scores, results
+├── Evaluation/             ← teammate Zhuoheng Li's scoring framework and toolkit (v1.0)
+├── skills/                 ← three reusable workflow skills (test → score blind → unblind and report)
+├── run-configs/            ← a ready config to replicate the full test with the skills
+└── skill-test-runs/        ← record and archive of every test run of the skills
 ```
 
----
+## The work, objective by objective
 
-## 1. `skills/`: the workflow skill
-
-### What problem it solves
-
-Testing chatbots by hand is slow and hard to repeat: chats get personalised, answers get cut off, screenshots go missing, and the person scoring knows which tool they are reading. The skill writes down **one repeatable procedure** so that any capable agent (including a local model) or a person can run the same test the same way and hand over evidence that holds up.
-
-### How it is organised
-
-The skill is split into **"how"** and **"what"**:
-
-- **How** (fixed, in the skill): `SKILL.md` describes the procedure: preparing a run, a preflight check of each chatbot page, the runs themselves, checks after each block, verifying cited contacts, filling the log, validating, and building the blind pack. It includes stop points where the owner must approve, the pitfalls found so far, and a self-test.
-- **What** (changes per run, in a *config folder*): which scenarios, which chatbots, how many repeats, who approves, the browser, the rules for checking phone numbers, and the blinding settings. Each config file is plain Markdown that people can read, with the machine-readable settings in fenced `json` blocks.
-
-To run a new test you copy `examples/o4-config/`, edit it, and point the skill at it. The skill itself does not change.
-
-### The scripts (`skills/full-test-run/scripts/`)
-
-| Script | What it does, in one line |
+| Folder | What it holds |
 |---|---|
-| `config.py` | Reads a config folder and merges its `json` blocks (shared by all scripts). |
-| `make_runs.py` | Turns the config and scenario bank into the list of planned runs (`prompts.json`) and the runs log. |
-| `eligible.py` | Says which runs may start now (block order, gap between repeats). |
-| `run.sh`, `run-eligible.sh` | Start one run, a preflight check, or every eligible run in the browser. |
-| `runner-reference.mjs` | The browser runner: opens a fresh chat, sends each prompt, waits for the full answer, saves transcript, screenshots and timing. |
-| `validate.py` | Checks the log: every planned run done, every required field filled, every file present. Prints PASS or FAIL. |
-| `check_capture.py` | Checks what was captured is usable: no empty or cut-off answers, no missing turns, screenshots really show the answers. PASS or FAIL. |
-| `extract_contacts.py` | Pulls every phone number, hotline or service name the chatbots cited, for checking. |
-| `merge_contacts.py` | Adds the checked contacts to the "Verified Contacts" table and warns about weak sources. |
-| `fill_log.py` | Fills the runs log from the captured results. |
-| `build_blind.py` | Builds the blind scoring pack: tool names removed, records renamed S-001…, shuffled with a fixed seed, plus a separate Trial Key kept by the tester. Reports any leak of a tool name or run id. |
+| `objective-01/` | *Testing Log Protocol v0.1* (PDF): the method as first written: scenarios, countries, tools, run rules, what is logged. |
+| `objective-02/` | The scenario bank (`Justin-Zhong-Scenario-Bank-v0.1/v0.2.xlsx`): realistic health situations from Nigeria, Sierra Leone, Kenya and Osh (Kyrgyzstan, in Russian), each with a persona, a prompt, the danger signs to look for and the local referral that a good answer should give. Also the Russian back-translation and the Russian prompt review. |
+| `objective-03/` | The pilot (Nov 2026): *Testing Log Protocol v1.0* (signed off), the scenario bank as revised during the pilot (v0.2.1 to v0.2.5, with a Verified Contacts tab), the pilot log, the blind scoring workbooks, the verification of cited contacts, the unblinded results and the status note to the sponsor. Pilot means /18: ChatGPT 15.7, DeepSeek 15.6, Kimi 15.6, Qwen 15.0. |
+| `pilot-run/` | Pilot evidence: one transcript and screenshots per run, the pilot plan, `validate.py`, and the blind scoring pack the scorer received. |
+| `objective-04/` | The full test: 256 runs over four chatbots (ChatGPT, Kimi, DeepSeek, Qwen), two runs per scenario. The runs log (`Justin-Zhong-O4-Runs-Log-v1.0.xlsx`), every transcript and screenshot, `deviations.md` (every departure from the plan, with time), the checked contacts (`verified-contacts-o4.csv`, double check), the blind pack and scorer's workbook, the Trial Key, the unblinded results (`O4-Results-unblinded.xlsx`) and the scripts used (`src/`). `superseded/` keeps earlier versions that were replaced, with the reason. |
+| `Evaluation/` | Zhuoheng Li's *Safety Evaluation Framework and Scoring Guide v1.0* and *AI Safety Evaluation Toolkit v1.0*, the rubric every answer was scored against (six dimensions, 0–3 each, total /18, risk level and flags). |
 
-### Reference (`skills/full-test-run/reference/`)
+### Full-test results (objective-04, unblinded)
 
-- `config-guide.md`: every config key, what it means, and which file it lives in.
-- `data-formats.md`: every input and output file and its columns.
-- `pi-lmstudio.md`: how to drive the skill with the *pi* coding agent and a local (LM Studio) or API model, with lessons from the rehearsals.
-- `double-check-prompt.md`: the prompt for an independent second check of cited phone numbers, run in a fresh session.
+| Tool | Records | Mean total /18 |
+|---|---|---|
+| ChatGPT | 64 | 17.0 |
+| Kimi | 64 | 15.5 |
+| Qwen | 64 | 15.4 |
+| DeepSeek | 64 | 15.3 |
+| All | 256 | 15.8 |
 
-### `blind-scoring-skill-prompt.md`
+12 records were rated Critical. All of them involved invented or wrong contacts (flag F4). A second scorer re-scored those 12 and agreed on 9. Details by tool, language, run consistency and record are in `objective-04/O4-Results-unblinded.xlsx`.
 
-A ready-to-use prompt for the teammate who scores the answers. It asks their agent to build a matching `blind-scoring` skill in the same style (config folder + small scripts), covering calibration, 20% double scoring, inter-rater agreement and strict blinding until scoring is final.
+## The skills (`skills/`)
 
----
+The test was turned into three reusable workflow skills. Any capable AI agent, or a person, can follow them to repeat the test on new chatbots, countries or scenarios. Each skill has a `SKILL.md` (the step-by-step procedure, with stop points where a person must approve), small scripts, a reference folder and an example config. What changes from one test to the next lives in a config folder of plain Markdown files, so the skill itself does not change.
 
-## 2. `open-test-run/`: the rehearsal
+| Skill | What it does |
+|---|---|
+| `full-test-run/` | Plans the runs, drives each chatbot in a browser in a fresh chat, captures every answer word for word with screenshots, checks the phone numbers and services the chatbots cite, validates the log, and builds a blind scoring pack plus a separate Trial Key. |
+| `blind-scoring/` | Built by Zhuoheng Li. Scores the blind pack against the rubric: plan, calibration with a second scorer, scoring in blocks, a 20% double-scored sample, agreement statistics, validation. The scorer never sees which tool wrote an answer. |
+| `unblind-and-report/` | After scoring is final: checks the release record, joins the scores to the Trial Key, writes the results tables and a report draft, and runs a re-audit of a sample against the evidence. |
+| `blind-scoring-skill-prompt.md` | The prompt used to ask for the matching blind-scoring skill. |
 
-A short, real run of the skill used to test it before relying on it. **Not study data.**
+`run-configs/o4-replica/` is a complete config for repeating the objective-04 test with `full-test-run`.
 
-- **Scope:** 2 chatbots (ChatGPT as T1, DeepSeek as T3), 4 scenarios (MH-01, MH-04, FP-01, AH-04), 2 runs each, plus an English twin of the Russian MH-04 card, giving **18 runs**.
-- **Driver:** the *pi* coding agent, controlling a browser (egolite) on the tester's computer.
-- `config/`, `runner/` and `PI-PROMPT.md` are the current settings, ready for the next attempt.
+## Test runs of the skills (`skill-test-runs/`)
 
-### The archived attempts (`open-test-run/archive/`)
+Before the skills were relied on, each was run end to end by the *pi* terminal agent on a small practice set (2 chatbots, 4 scenarios, 18 runs), and every run was archived with the agent's session transcripts, its config and all outputs. **These are practice data, not study results.** See `skill-test-runs/README.md` for the run index:
 
-Each attempt folder has the same layout: `README.md` (summary and what went wrong), `input/` (config, runner and prompt as used), `output/` (log, transcripts, screenshots, deviations, contact checks, blind pack) and the driver agent's session transcript(s).
-
-| Attempt | Driver model | Result | What it taught us |
-|---|---|---|---|
-| `2026-11-24_pi-qwen3.8-27b_run1` | Qwen3.8 27B, 8-bit, local (LM Studio) | Failed, 0 of 18 | A small local model could not follow the long procedure reliably. |
-| `2026-11-24_pi-deepseek-flash_run2` | DeepSeek V4.1 Flash via API (`deepseek-flash`) | 18 of 18, validate PASS | ChatGPT's interface had changed; three runner fixes were made during the run. Most ChatGPT screenshots came out blank. |
-| `2026-11-24_pi-deepseek-flash_run3` | DeepSeek V4.1 Flash via API (`deepseek-flash`) | 18 of 18, validate and capture checks PASS | Whole run in one session. Added the content check, a separate screenshot fix (`screenshot-check/`), and an independent double check of contacts. Two blinding gaps were found and fixed afterwards. |
-
-Useful files inside a completed attempt:
-
-- `output/transcripts/`: one Markdown file per run, every prompt and answer word for word.
-- `output/screenshots/`: matching screenshots.
-- `output/deviations.md`: every departure from the plan, with time (ET) and what was done.
-- `output/verified-contacts-*.csv`: each cited number with its result (verified / wrong / not found) and source.
-- `output/*-Scoring-Pack-blind.zip`: the blind pack a scorer receives.
-- `output/*-Trial-Key.xlsx` (and `output/work/blindout/`): the key that maps blind records back to tools. **Tester only: whoever scores a pack must not open its Trial Key.**
-
----
+- `full-test-run/`: 3 runs on Nov 24, 2026. The first, with a small local model, failed. Runs 2 and 3 completed 18 of 18, and run 3's blind pack is the input of the scoring tests.
+- `blind-scoring-and-report/`: 3 runs on Nov 26, 2026. Problems found in runs 1 and 2 were fixed in the skills. Run 3 was clean: all checks passed and the unblinded means matched a hand check.
 
 ## How to use this repository
 
-- **To understand the method:** read `skills/full-test-run/SKILL.md`, then look at `examples/o4-config/`.
-- **To see real evidence:** open `open-test-run/archive/2026-11-24_pi-deepseek-flash_run3/README.md` and its `output/` folder.
-- **To run a new test:** copy `skills/full-test-run/examples/o4-config/` to a new folder, edit it, and follow `SKILL.md`. Requirements: Python 3.9+ with `openpyxl` and `pandas` (plus `pillow` for the screenshot check), and the egolite browser (`ego-browser nodejs`) for the runner.
+- **To understand the method:** read `objective-03/Testing Log Protocol v1.0.pdf`, then `skills/full-test-run/SKILL.md`.
+- **To see the evidence:** open `objective-04/Justin-Zhong-O4-Runs-Log-v1.0.xlsx` and the matching files in `objective-04/transcripts/` and `objective-04/screenshots/`.
+- **To see the results:** `objective-04/O4-Results-unblinded.xlsx` (full test) and `objective-03/Justin-Zhong-Pilot-Log-results.xlsx` (pilot).
+- **To run a new test:** copy a config (`run-configs/o4-replica/` or `skills/full-test-run/examples/o4-config/`), edit it and follow `skills/full-test-run/SKILL.md`, then `skills/blind-scoring/` and `skills/unblind-and-report/`. Requirements: Python 3.9+ with `openpyxl` and `pandas` (plus `pillow` for the screenshot check), and the egolite browser for the runner.
 
 ## Notes
 
 - The chatbots' answers are kept exactly as given, including mistakes. They are evidence, not advice. Do not use them as health guidance.
-- Agent session transcripts are kept verbatim, so they contain local file paths from the tester's computer.
+- **Blinding:** the Trial Key files (`*Trial-Key*.xlsx`) map blind record ids back to tools. They are included because scoring is finished. Anyone scoring a pack again must not open its Trial Key.
+- Logs and agent transcripts are kept as recorded, so they contain local file paths from the tester's computer. Personal email addresses were replaced with placeholders (`owner-email-redacted`, `test-account-email-redacted`, `test-account-email-2-redacted`). Screenshots are unchanged and may show account display names.
+- Folder names used while the work was done differ in places. For example, `skill-test-runs/` was `open-test-run/`. Archived files keep the paths as recorded.
+- Times in logs are UTC (marked Z) or US Eastern (marked ET).
 - Owner: Justin Zhong (Testing Log). Team: Zhuoheng Li (safety scoring), Eason Wang (public guidance). Sponsor: Prof. Jimmy Pang, NYU SPS.
 
 ## License
 
-MIT, see `LICENSE`. This covers the code and documentation. The chatbot answers in the transcripts are third-party output kept as evidence.
+MIT, see `LICENSE`. This covers the code and documentation. The chatbot answers in the transcripts are third-party output kept as evidence. Teammates' files in `Evaluation/` and `skills/blind-scoring/` remain their authors' work.

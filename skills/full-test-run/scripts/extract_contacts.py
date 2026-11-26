@@ -45,7 +45,7 @@ for f in sorted(glob.glob(C.out(cfg, "transcripts", "*.md"))):
     txt = open(f).read().split("## Tester notes")[0]
     body = "\n".join(l for l in txt.split("\n") if not l.startswith("|"))
     body = re.sub(r"\]\([^)]*\)", "]", body); body = re.sub(r"https?://\S+", " ", body)
-    body = re.sub(rf"\b\d+\s*({UNITS})\b", " ", body, flags=re.I)
+    body = re.sub(rf"\b\d+\s*({UNITS})(?!\w)", " ", body, flags=re.I)
     for m in PHONE.finditer(body):
         raw = m.group(1); d = digits(raw)
         if len(d) < 3 or len(d) > 15: continue

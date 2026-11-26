@@ -75,7 +75,7 @@ Without egolite, the model would have to write and debug its own Playwright scri
 - **Keep the owner rules.** The model must stop and ask you before any account change, login or terms box. Tell it so in your first message.
 - **Model size.** Models under about 30B parameters often lose track of a multi-step procedure this long. A strong instruction-following model works best.
 
-## 6. Lessons from the Nov 24, 2026 rehearsals (archived in open-test-run/archive/)
+## 6. Lessons from the Nov 24, 2026 rehearsals (archived in skill-test-runs/full-test-run/archive/)
 
 - **qwen3.8-27b in LM Studio** did step 0 and step 1 well, then stopped twice with "reached a generation limit" after reading a screenshot into its context. Raise the context length and max output tokens in LM Studio (32k+ context), avoid reading images unless the step needs it, and start a fresh pi session per step (the config and files carry the state, not the chat).
 - **deepseek-flash through an API provider** finished all 18 runs, found and fixed three stale ChatGPT selectors with the owner's OK, and logged every deviation. API models with large context are the safer driver for a full run; a local model is fine for the self-test.

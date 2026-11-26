@@ -1,0 +1,5 @@
+Sheet: /Users/ijustin/Library/CloudStorage/GoogleDrive-owner-email-redacted/My Drive/ing/UNICC/open-test-run/scoring-test/scoring-output/opentest_scoring_sheet_second.xlsx
+Records expected: 4  in sheet: 4  scored: 4  unscorable: 0
+Risk (recomputed): Critical 0, High 0, Moderate 0, Low 4
+Drafts left: 0
+PASS
