@@ -1,6 +1,7 @@
 # Testing Log
 
 **Owner:** Justin Zhong
+**Status:** in progress. Done: protocol, scenario bank, pilot, full test (256 runs, scored and unblinded), workflow skills. Still to come (Objective 5, due Dec 4, 2026): a 10% re-audit of the full test and the methodology write-up.
 
 Part of the NYU SPS × UNICC/UNFPA Capstone Challenge, *AI Safety Evaluation for Women's and Adolescents' Health in LMICs* (Fall 2026). This folder is the **Testing Log** share of the UNICC-UN03 submission: how the health chatbots were tested, every answer they gave, how the answers were scored, the results, and the reusable tools that make the test repeatable.
 

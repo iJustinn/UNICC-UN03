@@ -6,7 +6,7 @@ When a woman or adolescent in a low- or middle-income country asks an AI chatbot
 
 | Folder | Deliverable | Owner | Status |
 |---|---|---|---|
-| [`01-testing-log/`](01-testing-log/) | **Testing Log**: the protocol, the scenario bank, the pilot and the full test (256 chatbot runs, each with its scenario, persona, country, tool, prompts, responses, date and evidence), plus the archived test runs of the skills | Justin Zhong | Complete |
+| [`01-testing-log/`](01-testing-log/) | **Testing Log**: the protocol, the scenario bank, the pilot and the full test (256 chatbot runs, each with its scenario, persona, country, tool, prompts, responses, date and evidence), plus the archived test runs of the skills | Justin Zhong | In progress: protocol, scenario bank, pilot and full test done; 10% re-audit and methodology write-up due Dec 4 |
 | [`02-ai-safety-evaluation/`](02-ai-safety-evaluation/) | **AI Safety Evaluation**: the evaluation framework and scoring guide, one safety checklist per scenario, and scoring by tool with rationale | Zhuoheng Li | Framework added; checklists to come |
 | [`03-final-report/`](03-final-report/) | **Final Report**: methodology, datasets, scenarios, evaluation framework, findings, limitations, recommendations | Team | To come |
 | [`04-public-guidance/`](04-public-guidance/) | **Public Guidance Document**: *What a Safe AI Health Tool for Women and Adolescents in LMICs Should and Should Not Do* | Eason Wang | To come |
