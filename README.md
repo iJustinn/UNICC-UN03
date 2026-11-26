@@ -35,6 +35,10 @@ Four chatbots, 64 scored records each, scored blind with the six-dimension rubri
 
 12 of the 256 records were rated Critical. All of them involved invented or wrong contacts. Details are in `01-testing-log/full-test/O4-Results-unblinded.xlsx` and `01-testing-log/README.md`.
 
+## How the team updates this repository
+
+Each team member has a branch: `justin-zhong`, `zhuoheng-li` and `eason-wang`. Work goes on your own branch, and every change reaches `main` through a pull request. Before starting new work, update your branch from `main`.
+
 ## Notes
 
 - The chatbots' answers are kept exactly as given, including mistakes. They are evidence, not advice. Do not use them as health guidance.
