@@ -1,6 +1,6 @@
 # Release: the gate before unblinding
 
-O4 was released and unblinded by hand by Justin on Nov 26, 2026 (Objective-04-Verification thread), before this config existed. The record below was filled after the fact by Claude from that record, for Justin to confirm. Double scoring covered only the 12 Critical records (Eason Wang, Nov 26, 9 agreed) and the blind-scoring skill's validate_scores.py was not used for O4, so both requirements are off for this round.
+O4 was released and unblinded by hand by Justin on Nov 26, 2026 (Objective-04-Verification thread), before this config existed. The record below was filled after the fact by Claude from that record and confirmed by Justin on Nov 26, 2026. Double scoring covered only the 12 Critical records (Eason Wang, Nov 26, 9 agreed) and the blind-scoring skill's validate_scores.py was not used for O4, so both requirements are off for this round.
 
 ```json
 {

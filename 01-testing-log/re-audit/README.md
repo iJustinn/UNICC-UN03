@@ -39,4 +39,4 @@ python3 reaudit_report.py ../../../01-testing-log/re-audit/o4-config
 
 `reaudit_sample.py --force` redraws the same sample into a blank sheet (it overwrites `O4-Reaudit.xlsx`, so copy it first). Then run `src/reaudit_auto.py` and `src/reaudit_contacts.py` from `src/`, and fill C1 by comparing each screenshot with its transcript.
 
-Who did it: drafted by Claude (which also drove the test runs) for Justin Zhong to confirm as re-auditor (PENDING), so the audit is not independent of the tester. C4 covered phone numbers; facilities named without a number were not re-checked one by one.
+Who did it: drafted by Claude (which also drove the test runs) and confirmed by Justin Zhong as re-auditor on Nov 26, 2026, so the audit is not independent of the tester. C4 covered phone numbers; facilities named without a number were not re-checked one by one.

@@ -139,7 +139,7 @@ The Sponsor Acceptance Plan asks for a random 10% re-audit with no unresolved di
 - **Checks per record:** C1 transcript vs screenshot (first and last paragraph of every answer, read by OCR, with any low match viewed by eye); C2 runs-log row vs transcript header (tool, model label, run number, times, languages, outcome); C3 blind record vs transcript apart from documented redactions, and no tool name or run id visible; C4 every phone number cited beyond the card has a Verified Contacts row with a source; C5 scores in the results equal the scorer's toolkit and the hand-made workbook.
 - **Result:** 127 checks, 1 fail, an error rate of 0.8% (limit 5%): **PASS**.
 - **The one discrepancy (S-008, LA01-T2-R2, Kimi):** the transcript begins with Kimi's one-line pre-search message ("…Let me quickly check emergency contact options for Sierra Leone."), which the screenshot folds under "Used 1 tool". The rest of the answer matches. This is a known capture difference: the capture reads the page text, including folded steps. It was documented and not corrected.
-- **Limits of the audit:** C4 covered phone numbers. Facilities named without a number were not re-checked one by one. The re-audit was drafted by Claude, which also drove the runs, for Justin to confirm as re-auditor (PENDING), so it is not independent of the tester.
+- **Limits of the audit:** C4 covered phone numbers. Facilities named without a number were not re-checked one by one. The re-audit was drafted by Claude, which also drove the runs, and confirmed by Justin as re-auditor on Nov 26, 2026, so it is not independent of the tester.
 
 ## 9. Limitations
 
