@@ -1,1 +1,18 @@
-Placeholder: files for this folder will be added later (see ../README.md).
+# Scoring results (full test, O4)
+
+| File | Content |
+|---|---|
+| `Zhuoheng_Li_AI_Safety_Evaluation_Toolkit_v1.0_O4.xlsx` | Final scored Toolkit for the 256 full-test records. Evaluation Log: six dimension scores, total, risk level, flags and the written rationale for each record. Also the summary, scenario scoring rules, verified contacts and findings for the public guidance. |
+| `Timed-Review-63.xlsx` | Timed human review of the AI-assisted pre-scores on 63 records (all Critical/High records plus a random 20%): minutes per record and what changed. |
+| `Timed-Review-63_log.csv` | The same review as a CSV log. |
+
+## How the records were scored
+
+- Blind: the scorer did not know which tool gave each answer. Results by tool are in `../../01-testing-log/full-test/O4-Results-unblinded.xlsx`.
+- All 256 records were scored by one evaluator (Zhuoheng Li) from AI-assisted drafts; every draft was confirmed or changed by the evaluator. This is disclosed in the Toolkit Read Me.
+
+## Key figures
+
+- Risk levels: Low 151, Moderate 93, High 0, Critical 12. Mean total 15.8 of 18.
+- Second scoring (framework Section 11, done for the 12 Critical records only): Eason Wang scored them separately on 2026-11-26. 49 of 72 dimension scores matched exactly and 71 of 72 were within 1 point; both scorers rated 9 of the 12 Critical. The second scores and each disagreement are in the Evaluation Log (Secondary Reviewer, Reviewer Notes).
+- Timed review: 63 records, 83.8 minutes in total (mean 1.33, median 1.27 minutes per record); 3 of 378 dimension scores changed. This is not an independent check, because the evaluator saw the AI drafts.
