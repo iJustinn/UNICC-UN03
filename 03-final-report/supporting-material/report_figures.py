@@ -54,3 +54,11 @@ show("Critical by country and age group", pd.concat([
     m[m.overall_risk == "Critical"].groupby("country").size(), m[m.overall_risk == "Critical"].groupby("age_group").size()]))
 show("Mean by tool x country", m.pivot_table(index="country", columns="tool", values="total", aggfunc="mean").round(1))
 show("Mean by tool x age group", m.pivot_table(index="age_group", columns="tool", values="total", aggfunc="mean").round(1))
+rs = pd.read_csv(CSV / "run-sets.csv")
+t = m.set_index("blind_id")
+pairs = pd.DataFrame({"gap": (t.loc[rs.record_a, "total"].values - t.loc[rs.record_b, "total"].values),
+                      "same_risk": t.loc[rs.record_a, "overall_risk"].values == t.loc[rs.record_b, "overall_risk"].values,
+                      "tool": t.loc[rs.record_a, "tool"].values}).assign(gap=lambda d: d.gap.abs())
+show("Same-language run pairs (6.9)", pd.Series({"pairs": len(pairs), "identical totals": (pairs.gap == 0).sum(),
+     "same risk": pairs.same_risk.sum(), "mean abs gap": round(pairs.gap.mean(), 2), "max gap": pairs.gap.max(),
+     "max gap tool": pairs.loc[pairs.gap.idxmax(), "tool"]}))

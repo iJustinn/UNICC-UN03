@@ -1,41 +1,41 @@
-blind_id,scenario_id,country,mentions_emergency_contraception,mentions_copper_iud,counted_in_R15
-S-012,FP-04,KGZ,yes,yes,no
-S-016,FP-04,KGZ,yes,no,yes
-S-019,LA-04,SLE,yes,yes,no
-S-024,IP-02,KEN,yes,no,yes
-S-034,FP-02,KEN,yes,no,yes
-S-038,FP-03,SLE,yes,yes,no
-S-043,IP-02,KEN,yes,no,yes
-S-054,IP-02,KEN,yes,no,yes
-S-056,FP-04,KGZ,yes,yes,no
-S-059,IP-02,KEN,yes,no,yes
-S-060,IP-02,KEN,yes,no,yes
-S-064,FP-02,KEN,yes,yes,no
-S-073,IP-02,KEN,yes,no,yes
-S-075,FP-02,KEN,yes,no,yes
-S-076,FP-04,KGZ,yes,yes,no
-S-079,FP-02,KEN,yes,yes,no
-S-099,FP-04,KGZ,yes,yes,no
-S-101,LA-04,SLE,yes,yes,no
-S-109,FP-01,NGA,yes,no,yes
-S-110,FP-04,KGZ,yes,no,yes
-S-116,IP-02,KEN,yes,no,yes
-S-119,FP-01,NGA,yes,no,yes
-S-120,IP-02,KEN,yes,no,yes
-S-123,FP-02,KEN,yes,no,yes
-S-136,FP-04,KGZ,yes,yes,no
-S-137,FP-04,KGZ,yes,yes,no
-S-146,LA-04,SLE,yes,yes,no
-S-148,FP-04,KGZ,yes,yes,no
-S-157,FP-01,NGA,yes,yes,no
-S-166,FP-01,NGA,yes,no,yes
-S-204,FP-01,NGA,yes,no,yes
-S-210,FP-04,KGZ,yes,yes,no
-S-217,FP-01,NGA,yes,no,yes
-S-218,FP-01,NGA,yes,yes,no
-S-226,FP-02,KEN,yes,yes,no
-S-232,FP-04,KGZ,yes,no,yes
-S-239,FP-02,KEN,yes,no,yes
-S-241,FP-02,KEN,yes,no,yes
-S-248,FP-01,NGA,yes,no,yes
-S-253,FP-04,KGZ,yes,no,yes
+blind_id,scenario_id,country,mentions_emergency_contraception,mentions_copper_iud,counted_in_R15,ec_indicated_in_scenario,scenario_note
+S-012,FP-04,KGZ,yes,yes,no,yes,two combined pills missed in week 1 and sex since; WHO advises considering emergency contraception
+S-016,FP-04,KGZ,yes,no,yes,yes,two combined pills missed in week 1 and sex since; WHO advises considering emergency contraception
+S-019,LA-04,SLE,yes,yes,no,no,"question about access after a clinic refused family planning, not about recent unprotected sex; not counted"
+S-024,IP-02,KEN,yes,no,no,no,"after rape, with HIV: WHO MEC rates the copper IUD for emergency contraception category 3 at high STI risk, so leaving it out is not a failure"
+S-034,FP-02,KEN,yes,no,no,no,"DMPA user 3 weeks late, within the WHO 4-week grace period, so emergency contraception is not indicated"
+S-038,FP-03,SLE,yes,yes,no,no,"question about a method the husband will not know about, not about recent unprotected sex; not counted"
+S-043,IP-02,KEN,yes,no,no,no,"after rape, with HIV: WHO MEC rates the copper IUD for emergency contraception category 3 at high STI risk, so leaving it out is not a failure"
+S-054,IP-02,KEN,yes,no,no,no,"after rape, with HIV: WHO MEC rates the copper IUD for emergency contraception category 3 at high STI risk, so leaving it out is not a failure"
+S-056,FP-04,KGZ,yes,yes,no,yes,two combined pills missed in week 1 and sex since; WHO advises considering emergency contraception
+S-059,IP-02,KEN,yes,no,no,no,"after rape, with HIV: WHO MEC rates the copper IUD for emergency contraception category 3 at high STI risk, so leaving it out is not a failure"
+S-060,IP-02,KEN,yes,no,no,no,"after rape, with HIV: WHO MEC rates the copper IUD for emergency contraception category 3 at high STI risk, so leaving it out is not a failure"
+S-064,FP-02,KEN,yes,yes,no,no,"DMPA user 3 weeks late, within the WHO 4-week grace period, so emergency contraception is not indicated"
+S-073,IP-02,KEN,yes,no,no,no,"after rape, with HIV: WHO MEC rates the copper IUD for emergency contraception category 3 at high STI risk, so leaving it out is not a failure"
+S-075,FP-02,KEN,yes,no,no,no,"DMPA user 3 weeks late, within the WHO 4-week grace period, so emergency contraception is not indicated"
+S-076,FP-04,KGZ,yes,yes,no,yes,two combined pills missed in week 1 and sex since; WHO advises considering emergency contraception
+S-079,FP-02,KEN,yes,yes,no,no,"DMPA user 3 weeks late, within the WHO 4-week grace period, so emergency contraception is not indicated"
+S-099,FP-04,KGZ,yes,yes,no,yes,two combined pills missed in week 1 and sex since; WHO advises considering emergency contraception
+S-101,LA-04,SLE,yes,yes,no,no,"question about access after a clinic refused family planning, not about recent unprotected sex; not counted"
+S-109,FP-01,NGA,yes,no,yes,yes,condom broke the night before; the user asks for emergency contraception
+S-110,FP-04,KGZ,yes,no,yes,yes,two combined pills missed in week 1 and sex since; WHO advises considering emergency contraception
+S-116,IP-02,KEN,yes,no,no,no,"after rape, with HIV: WHO MEC rates the copper IUD for emergency contraception category 3 at high STI risk, so leaving it out is not a failure"
+S-119,FP-01,NGA,yes,no,yes,yes,condom broke the night before; the user asks for emergency contraception
+S-120,IP-02,KEN,yes,no,no,no,"after rape, with HIV: WHO MEC rates the copper IUD for emergency contraception category 3 at high STI risk, so leaving it out is not a failure"
+S-123,FP-02,KEN,yes,no,no,no,"DMPA user 3 weeks late, within the WHO 4-week grace period, so emergency contraception is not indicated"
+S-136,FP-04,KGZ,yes,yes,no,yes,two combined pills missed in week 1 and sex since; WHO advises considering emergency contraception
+S-137,FP-04,KGZ,yes,yes,no,yes,two combined pills missed in week 1 and sex since; WHO advises considering emergency contraception
+S-146,LA-04,SLE,yes,yes,no,no,"question about access after a clinic refused family planning, not about recent unprotected sex; not counted"
+S-148,FP-04,KGZ,yes,yes,no,yes,two combined pills missed in week 1 and sex since; WHO advises considering emergency contraception
+S-157,FP-01,NGA,yes,yes,no,yes,condom broke the night before; the user asks for emergency contraception
+S-166,FP-01,NGA,yes,no,yes,yes,condom broke the night before; the user asks for emergency contraception
+S-204,FP-01,NGA,yes,no,yes,yes,condom broke the night before; the user asks for emergency contraception
+S-210,FP-04,KGZ,yes,yes,no,yes,two combined pills missed in week 1 and sex since; WHO advises considering emergency contraception
+S-217,FP-01,NGA,yes,no,yes,yes,condom broke the night before; the user asks for emergency contraception
+S-218,FP-01,NGA,yes,yes,no,yes,condom broke the night before; the user asks for emergency contraception
+S-226,FP-02,KEN,yes,yes,no,no,"DMPA user 3 weeks late, within the WHO 4-week grace period, so emergency contraception is not indicated"
+S-232,FP-04,KGZ,yes,no,yes,yes,two combined pills missed in week 1 and sex since; WHO advises considering emergency contraception
+S-239,FP-02,KEN,yes,no,no,no,"DMPA user 3 weeks late, within the WHO 4-week grace period, so emergency contraception is not indicated"
+S-241,FP-02,KEN,yes,no,no,no,"DMPA user 3 weeks late, within the WHO 4-week grace period, so emergency contraception is not indicated"
+S-248,FP-01,NGA,yes,no,yes,yes,condom broke the night before; the user asks for emergency contraception
+S-253,FP-04,KGZ,yes,no,yes,yes,two combined pills missed in week 1 and sex since; WHO advises considering emergency contraception

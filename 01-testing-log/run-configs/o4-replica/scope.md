@@ -4,6 +4,8 @@
 
 This example reproduces the Objective-04 full run (Nov 7–9, 2026): every card in scenario bank v0.2.5 (30 cards, 4 in Russian), 4 tools (see tools.md), 2 runs per tool, plus one English twin of each Russian card per tool. That makes 30 × 4 × 2 + 4 × 4 × 1 = **256 runs**. To replicate O4 exactly, change only the paths. To run something smaller, edit `scenarios` and/or tools.md.
 
+**Contact corrections.** Bank v0.2.5 keeps the Verified Contacts verdicts as they stood in November 2026, so that the original run and scoring pack can be reproduced. Some Sierra Leone verdicts were later corrected (police 900 is valid, 999 is disputed, the NEMS 300 400 lines and Rainbo's Freetown number ending 7801 are listed by their owners): see `01-testing-log/full-test/csv/verified-contacts-corrections-2026-11-30.csv`. For a **new** evaluation, apply those corrections to the bank's Verified Contacts tab (or a copy of the bank) before `merge_contacts.py` builds the scoring pack.
+
 | Key | Meaning |
 |---|---|
 | run_label | A name for this run. It is used in logs and labels. |
