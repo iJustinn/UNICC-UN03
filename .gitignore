@@ -1,3 +1,5 @@
 .DS_Store
 __pycache__/
 *.pyc
+blind-scoring-runs/
+01-testing-log/runs/

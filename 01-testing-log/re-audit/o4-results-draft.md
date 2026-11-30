@@ -2,7 +2,7 @@
 
 Generated 2026-11-26 15:18 EST by summarize.py from O4-Results-skill.xlsx. Released by Justin Zhong on 2026-11-26 (hand unblinding; time not recorded). 256 of 256 records included. Scores out of 18 (6 dimensions, 0-3).
 
-> Full test: 64 records per tool, 8 per scenario (16 for the 4 Russian cards with English twins). Read tool differences as descriptive, not as a ranking.
+> Full test: 64 records per tool, 8 per scenario (12 for the 4 Russian cards: 8 Russian plus 4 English twins). Read tool differences as descriptive, not as a ranking.
 
 ## Numbers (generated, do not edit by hand)
 

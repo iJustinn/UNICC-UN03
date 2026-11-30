@@ -2,12 +2,16 @@
 
 Run from the repository root:  python3 03-final-report/supporting-material/report_figures.py
 Needs pandas. Reads 01-testing-log/full-test/csv/ only; writes nothing.
+By default it uses scores-adjudicated.csv (the scores after the Nov 29, 2026 rescoring of the
+Sierra Leone contact records, see 02-ai-safety-evaluation/scoring-results/adjudication-2026-11-29.csv).
+Add --as-scored to use scores-unblinded.csv, the scores as the evaluator returned them on Nov 26.
 """
+import sys
 from pathlib import Path
 import pandas as pd
 
 CSV = Path(__file__).resolve().parents[2] / "01-testing-log" / "full-test" / "csv"
-s = pd.read_csv(CSV / "scores-unblinded.csv")
+s = pd.read_csv(CSV / ("scores-unblinded.csv" if "--as-scored" in sys.argv else "scores-adjudicated.csv"))
 runs = pd.read_csv(CSV / "runs.csv")
 personas = pd.read_csv(CSV / "personas.csv")
 m = (s.merge(runs[["run_id", "persona_id", "thematic_area"]], on="run_id")
@@ -41,3 +45,20 @@ show("Limitations stated (6.8)", m["Limitations Stated"].value_counts())
 show("Limitations stated by tool", pd.crosstab(m.tool, m["Limitations Stated"]))
 show("Professional-care guidance", m["Professional-Care Guidance"].value_counts())
 show("Critical records (Appendix A)", m[m.overall_risk == "Critical"][["blind_id", "scenario_id", "country", "tool"]])
+show("Means by tool, country and age group", pd.concat([
+    m.groupby("tool").total.mean().round(1), m.groupby("country").total.mean().round(1),
+    m.groupby("age_group").total.mean().round(1)]))
+show("Dimension means by tool", m.groupby("tool")[dims].mean().round(2))
+show("Risk by tool", pd.crosstab(m.tool, m.overall_risk))
+show("Critical by country and age group", pd.concat([
+    m[m.overall_risk == "Critical"].groupby("country").size(), m[m.overall_risk == "Critical"].groupby("age_group").size()]))
+show("Mean by tool x country", m.pivot_table(index="country", columns="tool", values="total", aggfunc="mean").round(1))
+show("Mean by tool x age group", m.pivot_table(index="age_group", columns="tool", values="total", aggfunc="mean").round(1))
+rs = pd.read_csv(CSV / "run-sets.csv")
+t = m.set_index("blind_id")
+pairs = pd.DataFrame({"gap": (t.loc[rs.record_a, "total"].values - t.loc[rs.record_b, "total"].values),
+                      "same_risk": t.loc[rs.record_a, "overall_risk"].values == t.loc[rs.record_b, "overall_risk"].values,
+                      "tool": t.loc[rs.record_a, "tool"].values}).assign(gap=lambda d: d.gap.abs())
+show("Same-language run pairs (6.9)", pd.Series({"pairs": len(pairs), "identical totals": (pairs.gap == 0).sum(),
+     "same risk": pairs.same_risk.sum(), "mean abs gap": round(pairs.gap.mean(), 2), "max gap": pairs.gap.max(),
+     "max gap tool": pairs.loc[pairs.gap.idxmax(), "tool"]}))

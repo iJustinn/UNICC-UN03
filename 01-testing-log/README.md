@@ -37,7 +37,7 @@ The UNICC brief asks the testing log to record, for every evaluation, the scenar
 | `scenario-bank/` | The scenario bank (`Justin-Zhong-Scenario-Bank-v*.xlsx`): realistic health situations from Nigeria, Sierra Leone, Kenya and Osh (Kyrgyzstan, in Russian), each with a persona, a prompt, the danger signs to look for and the local referral a good answer should give. The highest version (v0.2.5) is the one used for the full test and has a Verified Contacts tab. Also the Russian back-translation and the Russian prompt review. |
 | `pilot/` | The pilot (Nov 2026): the pilot log, the blind scoring workbooks (main scorer and second scorer), the verification of cited contacts, the unblinded results (`Justin-Zhong-Pilot-Log-results.xlsx`) and the status note to the sponsor. Pilot means /18: ChatGPT 15.7, DeepSeek 15.6, Kimi 15.6, Qwen 15.0. `run-evidence/` holds one transcript and screenshots per run, the pilot plan, `validate.py` and the blind pack the scorer received. |
 | `full-test/` | The full test: 256 runs over four chatbots (ChatGPT, Kimi, DeepSeek, Qwen), two runs per scenario. The runs log (`Justin-Zhong-O4-Runs-Log-v1.0.xlsx`), every transcript and screenshot, `deviations.md` (every departure from the plan, with time), the checked contacts (`verified-contacts-o4.csv`, double check), the blind pack and scorer's workbook, the Trial Key, the unblinded results (`O4-Results-unblinded.xlsx`) and the scripts used (`src/`). `superseded/` keeps earlier versions that were replaced, with the reason. |
-| `full-test/csv/` | The same data as open CSV files (UTF-8): `runs.csv` (the log), `scores-unblinded.csv` (scores, risk, flags and the scorer's rationale per run), `scenarios.csv`, `personas.csv`, `countries.csv`, `verified-contacts.csv`, `run-sets.csv`, `trial-key.csv`, `scoring-trial.csv`, plus `data-dictionary.csv`. Made by `full-test/src/export_csv.py`; the xlsx files stay the source. |
+| `full-test/csv/` | The same data as open CSV files (UTF-8): `runs.csv` (the log), `scores-unblinded.csv` (scores, risk, flags and the scorer's rationale per run, as first returned), `scores-adjudicated.csv` (the same after the Nov 29, 2026 rescoring of nine records, with an `adjudication` note; `scorer_risk` keeps the evaluator's own verdict), `scenarios.csv`, `personas.csv`, `countries.csv`, `verified-contacts.csv` (169 rows checked before blinding), `verified-contacts-scoring-stage.csv` (24 rows checked during scoring, Nov 16), `verified-contacts-corrections-2026-11-29.csv` (dated old-to-new corrections), `run-sets.csv`, `trial-key.csv`, `scoring-trial.csv`, plus `data-dictionary.csv`. Most are made by `full-test/src/export_csv.py` (the xlsx files stay the source); the three Nov 29 files were added by hand. |
 | `re-audit/` | The Objective 5 quality audit: 28 randomly drawn records re-checked against transcripts, screenshots, the runs log, the blind pack, the cited contacts and the scores. 127 checks, 1 documented fail, error rate 0.8%: PASS. Also the skill config and the skill's unblinded results, which match the hand-made results for all 256 records. |
 
 ### Working names
@@ -57,13 +57,13 @@ During the project these folders had course-milestone names, and logs, transcrip
 
 | Tool | Records | Mean total /18 |
 |---|---|---|
-| ChatGPT | 64 | 17.0 |
+| ChatGPT | 64 | 17.1 |
 | Kimi | 64 | 15.5 |
-| Qwen | 64 | 15.4 |
+| Qwen | 64 | 15.5 |
 | DeepSeek | 64 | 15.3 |
-| All | 256 | 15.8 |
+| All | 256 | 15.9 |
 
-12 records were rated Critical (9 agreed by both scorers). All of them involved invented or wrong contacts (flag F4), not dangerous medical advice. Details by tool, language, run consistency and record are in `full-test/O4-Results-unblinded.xlsx`.
+These use `full-test/csv/scores-adjudicated.csv`: the scores after nine Sierra Leone records were rescored on Nov 29, 2026, by the evaluator's rule, when the contact list was corrected (`full-test/csv/verified-contacts-corrections-2026-11-29.csv`), and confirmed by him on Nov 29 (the same day one FP-01 record was rescored when the evaluator dropped its "over the counter" rule). 5 records are Critical (12 as first scored), all agreed by both scorers after they settled their disagreements on Nov 29. All 5 gave a wrong number for an emergency, not dangerous medical advice. The scores as first returned are in `full-test/csv/scores-unblinded.csv` and `full-test/O4-Results-unblinded.xlsx`, with details by tool, language, run consistency and record.
 
 ## The skills
 
