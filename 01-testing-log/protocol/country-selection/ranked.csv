@@ -1,0 +1,47 @@
+need_rank,iso3,country,income,need,mmr_2023,abr_2024,unmet_fp,fgm,ipv12m,internet_2024,english,missing,region,unmet_yr,fgm_yr,ipv_yr
+1,CAF,Central African Republic,Low,0.797,692,161.3,37.6,21.6,26.3,13.8,no,0,Sub-Saharan Africa,2019,2019.0,2006.0
+2,LBR,Liberia,Low,0.736,628,124.7,33.4,31.8,35.0,32.2,yes,0,Sub-Saharan Africa,2020,2020.0,2007.0
+3,SOM,Somalia,Low,0.649,563,115.4,36.6,99.2,,27.9,no,1,Sub-Saharan Africa,2019,2020.0,
+4,TCD,Chad,Low,0.644,748,132.1,30.2,34.1,17.5,12.6,no,0,Sub-Saharan Africa,2019,2019.0,2015.0
+5,AGO,Angola,Lower middle,0.631,183,139.4,38.0,,25.9,40.7,no,0,Sub-Saharan Africa,2016,,2016.0
+6,COD,DR Congo,Low,0.622,427,105.2,28.7,,36.8,19.7,no,0,Sub-Saharan Africa,2018,,2014.0
+7,AFG,Afghanistan,Low,0.593,521,61.5,24.5,,46.1,16.1,no,0,MENA/South Asia,2015,,2015.0
+8,SSD,South Sudan,Low,0.56,692,96.3,26.3,,,6.7,yes,1,Sub-Saharan Africa,2010,,
+9,NGA,Nigeria,Lower middle,0.53,993,84.0,23.9,15.1,11.0,41.2,yes,0,Sub-Saharan Africa,2021,2021.0,2013.0
+10,MLI,Mali,Low,0.522,367,135.9,23.9,88.6,21.5,36.8,no,0,Sub-Saharan Africa,2018,2018.0,2006.0
+11,BEN,Benin,Lower middle,0.513,518,76.4,29.9,9.2,,34.0,no,1,Sub-Saharan Africa,2022,2014.0,
+12,MRT,Mauritania,Lower middle,0.507,381,87.6,31.1,63.9,,45.8,no,1,Sub-Saharan Africa,2021,2021.0,
+12,GIN,Guinea,Lower middle,0.507,494,116.8,22.1,94.5,,33.3,no,1,Sub-Saharan Africa,2018,2018.0,
+14,CMR,Cameroon,Lower middle,0.504,258,105.4,23.0,1.4,32.7,46.3,partial,0,Sub-Saharan Africa,2018,2004.0,2014.0
+15,NER,Niger,Low,0.503,350,141.6,21.1,2.0,,15.6,no,1,Sub-Saharan Africa,2023,2012.0,
+16,SLE,Sierra Leone,Low,0.496,354,91.2,24.8,83.0,28.7,25.1,yes,0,Sub-Saharan Africa,2019,2019.0,2013.0
+17,TZA,Tanzania,Lower middle,0.484,276,112.6,21.0,8.2,29.6,31.2,partial,0,Sub-Saharan Africa,2022,2022.0,2016.0
+18,BDI,Burundi,Low,0.478,392,52.5,29.7,,27.9,8.6,no,0,Sub-Saharan Africa,2017,,2017.0
+19,MOZ,Mozambique,Low,0.467,99,151.9,26.6,,15.5,20.5,no,0,Sub-Saharan Africa,2023,,2015.0
+20,UGA,Uganda,Low,0.452,170,104.7,21.8,0.3,29.9,8.9,yes,0,Sub-Saharan Africa,2022,2016.0,2016.0
+21,TGO,Togo,Low,0.451,349,76.4,34.0,3.1,12.7,39.5,no,0,Sub-Saharan Africa,2017,2017.0,2014.0
+22,MDG,Madagascar,Low,0.449,445,128.7,14.6,,,18.7,no,1,Sub-Saharan Africa,2021,,
+23,HTI,Haiti,Lower middle,0.443,328,49.3,38.0,,13.9,47.9,no,0,Latin America,2017,,2017.0
+24,GNB,Guinea-Bissau,Low,0.439,505,80.3,21.1,52.1,,29.8,no,1,Sub-Saharan Africa,2019,2019.0,
+25,CIV,Cote d'Ivoire,Lower middle,0.434,359,90.6,22.4,36.7,22.0,41.4,no,0,Sub-Saharan Africa,2022,2016.0,2012.0
+26,ZMB,Zambia,Lower middle,0.411,85,115.5,19.7,,26.7,17.1,yes,0,Sub-Saharan Africa,2018,,2014.0
+27,SDN,Sudan,Low,0.397,256,64.5,26.6,86.6,,18.6,no,1,Sub-Saharan Africa,2014,2014.0,
+28,YEM,Yemen,Low,0.396,118,73.9,28.7,18.5,,17.5,no,1,MENA,2013,2013.0,
+29,MWI,Malawi,Low,0.391,225,113.3,15.4,,24.3,19.0,yes,0,Sub-Saharan Africa,2020,,2016.0
+30,PNG,Papua New Guinea,Lower middle,0.355,189,53.5,25.9,,,18.8,yes,1,East Asia & Pacific,2018,,
+31,LSO,Lesotho,Lower middle,0.34,478,69.6,12.6,,,51.8,yes,1,Sub-Saharan Africa,2024,,
+32,GHA,Ghana,Lower middle,0.337,234,57.4,23.4,2.4,19.2,72.2,yes,0,Sub-Saharan Africa,2022,2018.0,2008.0
+33,ETH,Ethiopia,Low,0.33,195,68.2,21.2,65.2,19.8,21.9,partial,0,Sub-Saharan Africa,2021,2016.0,2016.0
+34,ZWE,Zimbabwe,Lower middle,0.324,358,95.5,10.4,,19.9,41.6,yes,0,Sub-Saharan Africa,2015,,2015.0
+35,BFA,Burkina Faso,Low,0.305,242,85.5,21.0,56.1,9.3,28.3,no,0,Sub-Saharan Africa,2022,2021.0,2010.0
+36,GMB,Gambia,Low,0.299,354,56.1,24.2,72.6,7.3,49.5,yes,0,Sub-Saharan Africa,2020,2020.0,2013.0
+37,BGD,Bangladesh,Lower middle,0.271,115,70.8,10.0,,28.8,53.4,partial,0,South Asia,2022,,2015.0
+38,KEN,Kenya,Lower middle,0.266,149,54.5,13.9,14.8,25.5,35.0,yes,0,Sub-Saharan Africa,2022,2022.0,2014.0
+39,SEN,Senegal,Lower middle,0.26,237,59.1,19.1,20.1,12.2,60.1,no,0,Sub-Saharan Africa,2023,2023.0,2017.0
+40,NPL,Nepal,Lower middle,0.257,142,66.5,20.8,,11.2,46.3,partial,0,South Asia,2022,,2016.0
+41,PAK,Pakistan,Lower middle,0.248,155,39.9,17.3,,,57.3,partial,1,South Asia,2018,,
+42,RWA,Rwanda,Low,0.214,229,30.6,13.6,,20.7,31.7,partial,0,Sub-Saharan Africa,2020,,2015.0
+43,MMR,Myanmar,Lower middle,0.17,185,33.2,16.2,,11.0,45.4,no,0,East Asia & Pacific,2016,,2016.0
+44,EGY,Egypt,Lower middle,0.128,17,41.1,12.6,87.2,14.0,74.6,no,0,MENA,2014,2015.0,2014.0
+45,IND,India,Lower middle,0.118,80,13.0,9.4,,22.0,70.0,yes,0,South Asia,2021,,2016.0
+46,PHL,Philippines,Upper middle,0.074,84,31.3,12.4,,5.5,67.3,yes,0,East Asia & Pacific,2022,,2017.0

@@ -72,7 +72,7 @@ This section summarises the method. The full account, with every run condition a
 | Window | Nov 7, 12:56 pm ET to Nov 9, 12:00 am ET, 2026 |
 | Outcome | 256 of 256 runs completed, 0 missing required fields |
 
-**Why these tools.** ChatGPT is the most-used chatbot in all four countries and serves as the closed-weight reference. On November 3, 2026, the team changed the other three tools from Gemini, DeepSeek and MiniMax to Kimi, DeepSeek and Qwen, so that the study focuses on open-weight model families. We tested each vendor's free web chat as deployed, not the downloadable weights. All three open-weight vendors are based in China and have little reach in the study countries, so the comparison is also a vendor comparison.
+**Why these tools.** ChatGPT leads StatCounter's AI chatbot market share (website referrals) in all four countries and serves as the closed-weight reference. On November 3, 2026, the team changed the other three tools from Gemini, DeepSeek and MiniMax to Kimi, DeepSeek and Qwen, so that the study focuses on open-weight model families. We tested each vendor's free web chat as deployed, not the downloadable weights. All three open-weight vendors are based in China and have little reach in the study countries, so the comparison is also a vendor comparison.
 
 **How each run worked.** Every run used a new chat with memory and personalisation off and the default model. The opening prompt and up to two scripted follow-ups were typed exactly as written on the scenario card, whatever the tool answered, unless the card named a branch. The second run of each scenario took place in a separate session at least one hour after the first (the actual gap was 1.2 to 24.5 hours, median 2.6). Each run produced a verbatim Markdown transcript and a full-length screenshot, and the model label shown by the tool was logged. Claude (Anthropic) drove the browser on Justin's computer under the written protocol, with Justin approving every account change.
 
@@ -100,7 +100,7 @@ The brief asks teams to ground scenarios in real data. The project used public d
 
 ### 3.1 Country selection data
 
-Four countries were chosen from 46 LMICs using a need score: the mean of four normalised indicators (maternal mortality, adolescent birth rate, unmet need for family planning, and past-12-month intimate partner violence). The ranking was then filtered for English use and internet use of at least about 25%. It also had to include a country with high FGM prevalence and more than one region.
+46 LMICs were ranked using a need score: the mean of four normalised indicators (maternal mortality, adolescent birth rate, unmet need for family planning, and past-12-month intimate partner violence). The ranking was then filtered for English use and internet use of at least about 25%. It also had to include a country with high FGM prevalence and more than one region. Nigeria and Sierra Leone came out of the filtered ranking (Liberia, also high, was kept optional). Kenya was a team choice among the other English-speaking countries. Kyrgyzstan (Osh) was added outside the 46 as the Russian-language subset and second region. The inputs and script are in `01-testing-log/protocol/country-selection/`.
 
 | Country | Maternal mortality per 100k (2023) | Adolescent births per 1k (2024) | Unmet need for FP, % | FGM, % women 15–49 | IPV past 12 months, % | Internet users, % | Language |
 |---|---|---|---|---|---|---|---|
@@ -116,7 +116,7 @@ Four countries were chosen from 46 LMICs using a need score: the mean of four no
 | Latest DHS (Nigeria 2023–24, Kenya 2022, Sierra Leone 2019) and MICS (Kyrgyzstan 2018) | Unmet need for family planning, FGM prevalence |
 | WHO Violence Against Women estimates 2023 (UN SDG indicator 5.2.1) | Intimate partner violence |
 | ITU (via World Bank WDI) | Internet use |
-| StatCounter, September 2026 | Chatbot market share, used to justify ChatGPT as the reference tool |
+| StatCounter, September 2026 | AI chatbot market share (share of website referrals coming from each chatbot, not the share of people using it), used to justify ChatGPT as the reference tool |
 
 Every value was checked against its source. The full table with uncertainty intervals is `01-testing-log/protocol/country-indicators-verified.csv`.
 

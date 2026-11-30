@@ -27,16 +27,29 @@ A random 10% of the full-test records was re-checked against the evidence, as th
 
 ## Repeat it
 
-From `skills/unblind-and-report/scripts/`:
+**1. Verify the published result.** From `skills/unblind-and-report/scripts/`:
+
+```
+python3 reaudit_report.py ../../../01-testing-log/re-audit/o4-config
+```
+
+This reads the filled `O4-Reaudit.xlsx`, rewrites its result sheet with the same values, and should print `checks done 127, fails 1, error rate 0.008` and `PASS`. Run it first: the steps in 3 replace that workbook with a blank one.
+
+**2. Re-derive the unblinded results** (writes the same `O4-Results-skill.xlsx`, `o4-results.csv` and `o4-results-draft.md` again):
 
 ```
 python3 check_release.py ../../../01-testing-log/re-audit/o4-config
 python3 unblind.py       ../../../01-testing-log/re-audit/o4-config
 python3 summarize.py     ../../../01-testing-log/re-audit/o4-config
-python3 reaudit_sample.py ../../../01-testing-log/re-audit/o4-config --force   # same seed, same 28 records
-python3 reaudit_report.py ../../../01-testing-log/re-audit/o4-config
 ```
 
-`reaudit_sample.py --force` redraws the same sample into a blank sheet (it overwrites `O4-Reaudit.xlsx`, so copy it first). Then run `src/reaudit_auto.py` and `src/reaudit_contacts.py` from `src/`, and fill C1 by comparing each screenshot with its transcript.
+**3. Redraw and redo the audit yourself** (only in a scratch copy of the repository, never in the published folder). `reaudit_sample.py --force` redraws the same 28 records (same seed) into a **blank** `O4-Reaudit.xlsx`, replacing the filled one:
+
+```
+cp ../../../01-testing-log/re-audit/O4-Reaudit.xlsx /tmp/O4-Reaudit-filled.xlsx   # keep the published result
+python3 reaudit_sample.py ../../../01-testing-log/re-audit/o4-config --force
+```
+
+Then run `src/reaudit_auto.py` and `src/reaudit_contacts.py` from `src/`, fill C1 by comparing each screenshot with its transcript, fill the rest of the sheet, and only then run `reaudit_report.py` on your filled copy.
 
 Who did it: drafted by Claude (which also drove the test runs) and confirmed by Justin Zhong as re-auditor on Nov 26, 2026, so the audit is not independent of the tester. C4 covered phone numbers; facilities named without a number were not re-checked one by one.

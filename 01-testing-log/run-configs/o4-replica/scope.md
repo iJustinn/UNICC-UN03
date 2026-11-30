@@ -31,7 +31,7 @@ This example reproduces the Objective-04 full run (Nov 7–9, 2026): every card 
   "run_label": "O4 full run replica",
   "protocol_version": "v1.0",
   "project_root": "../..",
-  "scenario_bank": "objective-03/Justin-Zhong-Scenario-Bank-v0.2.5.xlsx",
+  "scenario_bank": "scenario-bank/Justin-Zhong-Scenario-Bank-v0.2.5.xlsx",
   "scenarios": "all",
   "runs_per_tool": 2,
   "base_language": "en",

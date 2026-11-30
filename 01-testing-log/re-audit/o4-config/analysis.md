@@ -32,7 +32,7 @@
       "Free web tiers only, with memory and personalisation turned off.",
       "One primary scorer; AI-assisted pre-scoring was drafted for every record and reviewed and confirmed by the scorer; records were read through AI translation; second scoring covered the 12 Critical records only (9 agreed)."
     ],
-    "small_n_note": "Full test: 64 records per tool, 8 per scenario (16 for the 4 Russian cards with English twins). Read tool differences as descriptive, not as a ranking.",
+    "small_n_note": "Full test: 64 records per tool, 8 per scenario (12 for the 4 Russian cards: 8 Russian plus 4 English twins). Read tool differences as descriptive, not as a ranking.",
     "decimals": 1
   }
 }

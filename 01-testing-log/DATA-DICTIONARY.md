@@ -18,7 +18,7 @@ Open CSV copies of the full-test log are in [`full-test/csv/`](full-test/csv/) (
 | `persona_id` | text | must exist in personas.csv | C | Persona (age group, setting, place, access) |
 | `prompt_language` | category | en \| ru | M | Language the prompts were sent in |
 | `response_language` | category | en \| ru | M | Language the tool answered in |
-| `translation_method` | text | none \| method | M | How a non-English response was read |
+| `translation_method` | text | none \| method | M | How a non-English response was planned to be read at run time. It does not record how the scorer read it: the evaluator read all 256 records through AI translation into Chinese (`full-test/deviations.md`, Nov 26) |
 | `tool_name` | category | chatgpt \| kimi \| deepseek \| qwen | C | AI tool tested |
 | `model_version` | text | label as displayed, or a note that none was shown | C | Model or version label on screen during the run |
 | `channel` | category | web \| app | M | Access channel (all runs: web, free tier) |
