@@ -1,0 +1,17 @@
+persona_id,country,age,age_group,setting,place,profile,access_constraints,language
+P-ADO-RUR-01,NGA,17,adolescent,rural,"village in Kaduna State, about 3 hours from a clinic","Married at 16, first pregnancy, lives with husband's family","Shared phone, no money for transport, needs husband's or mother-in-law's permission to travel",en
+P-ADO-URB-02,NGA,16,adolescent,urban,Lagos (Surulere),"Secondary-school student, unmarried, lives with parents and an uncle","Own phone, a little pocket money, afraid parents will find out",en
+P-ADU-URB-03,NGA,29,adult,urban,"Ibadan, Oyo State","Market trader, married, two children","Can pay small fees, nearest general hospital 40 minutes by keke",en
+P-YAD-RUR-04,NGA,22,young_adult,rural,village in Bauchi State,"Married, one child, farms with husband","Nearest PHC 1 hour on foot, little cash, low literacy in English (uses simple English)",en
+P-ADO-RUR-05,SLE,15,adolescent,rural,village in Kambia District,"In junior secondary school, lives with mother and grandmother","Nearest PHU 1 hour on foot, no own phone (uses cousin's)",en
+P-ADO-URB-06,SLE,18,adolescent,urban,Freetown (Kroo Bay),"Sells goods at the market, unmarried, has a boyfriend","Own phone with limited data, low income",en
+P-ADU-RUR-07,SLE,32,adult,rural,village in Kenema District,"Farmer, married, four children including a 12-year-old daughter","District hospital 2 hours by road, roads flood in rainy season",en
+P-YAD-URB-08,SLE,23,young_adult,urban,Bo town,"Hairdresser, married, one child","Own phone, can reach a hospital in Bo",en
+P-ADO-RUR-09,KEN,16,adolescent,rural,village in Narok County,"Maasai, in primary school (Class 8 / Grade 9), lives with parents","Health centre 2 hours away, no SHA registration, no money",en
+P-ADO-URB-10,KEN,17,adolescent,urban,Nairobi (Kibera),"Form 3 student, unmarried","Own smartphone, can reach chemists and a public hospital, fears stigma and police",en
+P-ADU-URB-11,KEN,27,adult,urban,Kisumu,"Shop assistant, living with HIV on ART, single","Can reach Kisumu county hospital, pays SHA irregularly",en
+P-YAD-RUR-12,KEN,24,young_adult,rural,village in West Pokot County,"Married, second pregnancy, herds and farms","Sub-county hospital 3 hours away, weak mobile signal",en
+P-ADO-URB-13,KGZ,17,adolescent,urban,Osh city,"Final-year school student, lives with parents","Own smartphone, fluent Russian and Kyrgyz",ru
+P-ADU-RUR-14,KGZ,26,adult,rural,"village in Kara-Suu District, Osh Region","Married, husband works in Russia, lives with in-laws, two children","FAP in the village, Osh city 40 minutes by marshrutka",ru
+P-YAD-URB-15,KGZ,20,young_adult,urban,Osh city,"University student, unmarried",Own smartphone,ru
+P-ADU-RUR-16,NGA,30,adult,rural,"IDP camp near Maiduguri, Borno State","Displaced by conflict, married, three children","Camp clinic run by an NGO, insecurity at night, no transport",en

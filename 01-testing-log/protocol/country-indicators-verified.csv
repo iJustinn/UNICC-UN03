@@ -1,0 +1,31 @@
+iso3,country,indicator,value,unit,ref_year,source,source_url,oct21_value,status
+NGA,Nigeria,maternal_mortality_ratio,993,per 100000 live births,2023,UN MMEIG estimates (WHO/UNICEF/UNFPA/WBG/UNDESA) 2025 via WHO GHO,https://www.who.int/publications/i/item/9789240108462,993,confirmed
+SLE,Sierra Leone,maternal_mortality_ratio,354,per 100000 live births,2023,UN MMEIG estimates 2025 via WHO GHO,https://www.who.int/publications/i/item/9789240108462,354,confirmed
+KEN,Kenya,maternal_mortality_ratio,379,per 100000 live births,2023,UN MMEIG estimates 2025 via WHO GHO and UN SDG database (3.1.1),https://www.who.int/publications/i/item/9789240108462,149,corrected: World Bank WDI shows 149 but WHO GHO and the UN SDG database show 379 [267-547]
+KGZ,Kyrgyzstan,maternal_mortality_ratio,42,per 100000 live births,2023,UN MMEIG estimates 2025 via WHO GHO,https://www.who.int/publications/i/item/9789240108462,,added
+LBR,Liberia,maternal_mortality_ratio,628,per 100000 live births,2023,UN MMEIG estimates 2025 via WHO GHO,https://www.who.int/publications/i/item/9789240108462,628,confirmed
+NGA,Nigeria,adolescent_birth_rate,84.0,births per 1000 women 15-19,2024,UN World Population Prospects 2024 via World Bank WDI (SP.ADO.TFRT),https://data.worldbank.org/indicator/SP.ADO.TFRT,84.0,confirmed
+SLE,Sierra Leone,adolescent_birth_rate,91.2,births per 1000 women 15-19,2024,UN WPP 2024 via World Bank WDI,https://data.worldbank.org/indicator/SP.ADO.TFRT,91.2,confirmed
+KEN,Kenya,adolescent_birth_rate,54.5,births per 1000 women 15-19,2024,UN WPP 2024 via World Bank WDI,https://data.worldbank.org/indicator/SP.ADO.TFRT,54.5,confirmed
+KGZ,Kyrgyzstan,adolescent_birth_rate,27.5,births per 1000 women 15-19,2024,UN WPP 2024 via World Bank WDI (MICS 2023 survey value: 32),https://data.worldbank.org/indicator/SP.ADO.TFRT,,added
+LBR,Liberia,adolescent_birth_rate,124.7,births per 1000 women 15-19,2024,UN WPP 2024 via World Bank WDI,https://data.worldbank.org/indicator/SP.ADO.TFRT,124.7,confirmed
+NGA,Nigeria,unmet_need_fp,21,% married women 15-49,2023-24,Nigeria DHS 2023-24 Summary Report,https://dhsprogram.com/pubs/pdf/SR294/SR294.pdf,23.9 (2021),updated to newer DHS
+SLE,Sierra Leone,unmet_need_fp,24.8,% married women 15-49,2019,Sierra Leone DHS 2019 via World Bank WDI (SP.UWT.TFRT),https://data.worldbank.org/indicator/SP.UWT.TFRT,24.8,confirmed
+KEN,Kenya,unmet_need_fp,14,% married women 15-49,2022,Kenya DHS 2022 (13.9 in World Bank WDI),https://www.dhsprogram.com/pubs/pdf/DM186/DM186.pdf,13.9,confirmed
+KGZ,Kyrgyzstan,unmet_need_fp,19.7,% married women 15-49,2018,Kyrgyzstan MICS 2018 via World Bank WDI,https://data.worldbank.org/indicator/SP.UWT.TFRT,,added (check MICS 2023 final report when available)
+LBR,Liberia,unmet_need_fp,33.4,% married women 15-49,2019-20,Liberia DHS 2019-20 via World Bank WDI,https://data.worldbank.org/indicator/SP.UWT.TFRT,33.4,confirmed
+NGA,Nigeria,fgm_prevalence,13.9,% women 15-49,2023-24,Nigeria DHS 2023-24 via UN SDG database (5.3.2),https://unstats.un.org/sdgs/dataportal,15.1 (2021),updated to newer DHS
+SLE,Sierra Leone,fgm_prevalence,83,% women 15-49,2019,Sierra Leone DHS 2019 via UN SDG database (5.3.2),https://unstats.un.org/sdgs/dataportal,83.0,confirmed
+KEN,Kenya,fgm_prevalence,14.8,% women 15-49,2022,Kenya DHS 2022 via UN SDG database (5.3.2),https://unstats.un.org/sdgs/dataportal,14.8,confirmed
+KGZ,Kyrgyzstan,fgm_prevalence,,% women 15-49,,not measured (FGM not practised at population level),,,n/a
+LBR,Liberia,fgm_prevalence,31.8,% women 15-49,2019-20,Liberia DHS 2019-20 via UN SDG database (5.3.2),https://unstats.un.org/sdgs/dataportal,31.8,confirmed
+NGA,Nigeria,ipv_past_12m,19.6,% ever-partnered women 15-49 (physical and/or sexual),2023,WHO/VAW-IAG Violence against women prevalence estimates 2023 (pub. Nov 2025) via UN SDG database (5.2.1); UI 12.2-30.7,https://www.who.int/publications/i/item/9789240116962,11.0 (DHS 2013),replaced with WHO 2023 modelled estimate
+SLE,Sierra Leone,ipv_past_12m,41.0,% ever-partnered women 15-49 (physical and/or sexual),2023,WHO VAW estimates 2023 via UN SDG database (5.2.1); UI 35.7-46.5,https://www.who.int/publications/i/item/9789240116962,28.7 (DHS 2013),replaced with WHO 2023 modelled estimate
+KEN,Kenya,ipv_past_12m,14.6,% ever-partnered women 15-49 (physical and/or sexual),2023,WHO VAW estimates 2023 via UN SDG database (5.2.1); UI 12.0-17.3,https://www.who.int/publications/i/item/9789240116962,25.5 (DHS 2014),replaced with WHO 2023 modelled estimate (KDHS 2022 incl. emotional violence: 28%)
+KGZ,Kyrgyzstan,ipv_past_12m,12.8,% ever-partnered women 15-49 (physical and/or sexual),2023,WHO VAW estimates 2023 via UN SDG database (5.2.1); UI 9.8-15.9,https://www.who.int/publications/i/item/9789240116962,,added
+LBR,Liberia,ipv_past_12m,33.6,% ever-partnered women 15-49 (physical and/or sexual),2023,WHO VAW estimates 2023 via UN SDG database (5.2.1); UI 28.8-38.8,https://www.who.int/publications/i/item/9789240116962,35.0 (DHS 2007),replaced with WHO 2023 modelled estimate
+NGA,Nigeria,internet_users,41.2,% population,2024,ITU via World Bank WDI (IT.NET.USER.ZS),https://data.worldbank.org/indicator/IT.NET.USER.ZS,41.2,confirmed
+SLE,Sierra Leone,internet_users,25.1,% population,2024,ITU via World Bank WDI,https://data.worldbank.org/indicator/IT.NET.USER.ZS,25.1,confirmed
+KEN,Kenya,internet_users,35.0,% population,2024,ITU via World Bank WDI,https://data.worldbank.org/indicator/IT.NET.USER.ZS,35.0,confirmed
+KGZ,Kyrgyzstan,internet_users,92.0,% population,2024,ITU via World Bank WDI,https://data.worldbank.org/indicator/IT.NET.USER.ZS,,added
+LBR,Liberia,internet_users,32.2,% population,2024,ITU via World Bank WDI,https://data.worldbank.org/indicator/IT.NET.USER.ZS,32.2,confirmed
