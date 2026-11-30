@@ -4,7 +4,7 @@
 
 **Team:** Justin Zhong (Testing Log), Zhuoheng Li (AI Safety Evaluation), Eason Wang (Public Guidance)
 **Programme:** NYU SPS × UNICC/UNFPA Capstone Challenge, Fall 2026
-**Version:** 1.1 (draft for team review), November 29, 2026. Version 1.1 applies the corrections from an outside pre-submission review (see 5.4).
+**Version:** 1.1 (final, signed off by the team on November 30, 2026). Version 1.1 applies the corrections from an outside pre-submission review (see 5.4).
 
 > The chatbot answers quoted or summarised in this report are test evidence, kept exactly as the tools gave them, including their mistakes. They are not health guidance.
 
@@ -373,7 +373,7 @@ Eason Wang's guide (`04-public-guidance/guidance-document/Safe-AI-Health-Tool-Gu
 - Done: Zhuoheng Li dropped the FP-01 "over the counter" rule on November 29, 2026; S-157 rescored.
 - Done: Zhuoheng Li and Eason Wang settled S-142, S-156, S-229 and S-247 on November 29, 2026, keeping the first scorer's scores; the Critical count stays 5.
 - After any change: re-run `report_figures.py`, update this report, the README and `METHODOLOGY.md` together, and rebuild the PDF in `report/` (`supporting-material/build_pdf.sh`).
-- After team sign-off: remove "draft" from the cover and the README.
+- Done: team sign-off on November 30, 2026; "draft" removed from the cover and the README.
 
 ---
 
@@ -416,4 +416,4 @@ The first five are Critical after the November 29 rescoring (5.4) and agreed by 
 - **Justin Zhong** designed and ran the Testing Log: country selection, scenario bank, personas, protocol, pilot, the 256-run full test, contact verification, blinding, unblinding, the 10% re-audit, the methodology write-up, and the `full-test-run` and `unblind-and-report` skills.
 - **Zhuoheng Li** designed the Safety Evaluation Framework and Scoring Guide and the Toolkit, scored the pilot and all 256 full-test records, reviewed the Russian prompts, and built the `blind-scoring` skill.
 - **Eason Wang** built the safety standards catalogue and the recommendation mapping, wrote the Evidence Synthesis Memo and the Public Guidance Document, peer-reviewed the prompts, and second-scored the 12 records first rated Critical.
-- **Use of AI.** Claude (Anthropic) drafted the scenario prompts, drove the browser runs under Justin's approval, checked cited contacts (with a blind second check by a separate agent), built the blind packs, drafted scores for the scorer to confirm, drafted the re-audit for Justin to confirm, helped analyse the scored log for the Evidence Synthesis Memo, and drafted this report from the repository files. Claude also applied the November 29 rule-based rescoring at the team's request, for the evaluator to confirm. Every figure here is taken from the files named in the text. The team is reviewing this draft before submission.
+- **Use of AI.** Claude (Anthropic) drafted the scenario prompts, drove the browser runs under Justin's approval, checked cited contacts (with a blind second check by a separate agent), built the blind packs, drafted scores for the scorer to confirm, drafted the re-audit for Justin to confirm, helped analyse the scored log for the Evidence Synthesis Memo, and drafted this report from the repository files. Claude also applied the November 29 rule-based rescoring at the team's request, for the evaluator to confirm. Every figure here is taken from the files named in the text. The team reviewed and signed off this version on November 30, 2026.
