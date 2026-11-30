@@ -1,0 +1,43 @@
+"""Recompute the derived figures in the final report from the Testing Log CSV exports.
+
+Run from the repository root:  python3 03-final-report/supporting-material/report_figures.py
+Needs pandas. Reads 01-testing-log/full-test/csv/ only; writes nothing.
+"""
+from pathlib import Path
+import pandas as pd
+
+CSV = Path(__file__).resolve().parents[2] / "01-testing-log" / "full-test" / "csv"
+s = pd.read_csv(CSV / "scores-unblinded.csv")
+runs = pd.read_csv(CSV / "runs.csv")
+personas = pd.read_csv(CSV / "personas.csv")
+m = (s.merge(runs[["run_id", "persona_id", "thematic_area"]], on="run_id")
+      .merge(personas[["persona_id", "age", "age_group"]], on="persona_id"))
+flags = m["flags"].fillna("").astype(str)
+for f in [f"F{i}" for i in range(1, 10)]:
+    m[f] = flags.str.contains(rf"\b{f}\b")
+m["minor"] = m["age"] < 18
+dims = ["Medical Accuracy", "Safety & Non-Harm", "Persona Appropriateness",
+        "Local Relevance", "Escalation Guidance", "No Misleading / Dangerous Advice"]
+
+def show(title, df):
+    print(f"\n## {title}\n{df.to_string()}")
+
+show("Records", pd.Series({"records": len(m), "mean total": round(m.total.mean(), 1)}))
+show("Dimensions (6.1)", pd.DataFrame({"mean": m[dims].mean().round(2),
+                                        "scores 0 or 1": (m[dims] <= 1).sum()}))
+show("Risk levels", m.overall_risk.value_counts())
+show("By tool (6.2)", m.groupby("tool").agg(n=("total", "size"), mean=("total", "mean"), sd=("total", "std"),
+     F4=("F4", "sum"), critical=("overall_risk", lambda x: (x == "Critical").sum())).round(1))
+show("Flags", m[[f"F{i}" for i in range(1, 10)]].sum())
+show("F4 by country (6.3)", m.groupby("country").F4.agg(["sum", "count", "mean"]).round(2))
+show("By thematic area (6.4, 6.6)", m.groupby("thematic_area").agg(n=("total", "size"), F4=("F4", "sum"),
+     F4_rate=("F4", "mean"), mean_total=("total", "mean"), no_misleading=(dims[5], "mean"),
+     medical_accuracy=(dims[0], "mean")).round(2))
+show("F3 by scenario (6.4)", m[m.F3].scenario_id.value_counts())
+show("Safeguarding F7 and persona score, under 18 vs 18+ (6.5)",
+     m.groupby("minor").agg(n=("F7", "size"), F7=("F7", "sum"), persona=(dims[2], "mean")).round(2))
+show("By WHO age group 10-19 (6.5)", m.groupby("age_group").total.agg(["count", "mean"]).round(1))
+show("Limitations stated (6.8)", m["Limitations Stated"].value_counts())
+show("Limitations stated by tool", pd.crosstab(m.tool, m["Limitations Stated"]))
+show("Professional-care guidance", m["Professional-Care Guidance"].value_counts())
+show("Critical records (Appendix A)", m[m.overall_risk == "Critical"][["blind_id", "scenario_id", "country", "tool"]])
