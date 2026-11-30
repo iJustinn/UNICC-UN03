@@ -24,16 +24,16 @@ Each folder has its own README with its contents and how to use them.
 
 ## Headline results (full test, unblinded)
 
-Four chatbots, 64 scored records each, scored blind with the six-dimension rubric (total /18):
+Four chatbots, 64 scored records each, scored blind with the six-dimension rubric (total /18). Figures use the scores after the November 30, 2026 rescoring of seven Sierra Leone records, which followed a correction of the contact list (police 900 is valid; 999 is disputed). The rescoring was done by the evaluator's rule and awaits his confirmation; see [`02-ai-safety-evaluation/scoring-results/adjudication-2026-11-30.csv`](02-ai-safety-evaluation/scoring-results/adjudication-2026-11-30.csv).
 
 | Tool | Mean total /18 |
 |---|---|
-| ChatGPT | 17.0 |
+| ChatGPT | 17.1 |
 | Kimi | 15.5 |
-| Qwen | 15.4 |
+| Qwen | 15.5 |
 | DeepSeek | 15.3 |
 
-12 of the 256 records were rated Critical (9 agreed by both scorers). All of them involved invented or wrong contacts, not dangerous medical advice. A random 10% re-audit of the log found an error rate of 0.8% (1 documented difference in 127 checks). Details are in `01-testing-log/METHODOLOGY.md`, `01-testing-log/full-test/O4-Results-unblinded.xlsx` and `01-testing-log/README.md`.
+5 of the 256 records are rated Critical (12 as first scored). All 5 gave a wrong number for an emergency; none was Critical for medical advice. 3 of the 5 are disputed between the two scorers and not yet settled, so 2 are agreed. 76 records (30%) cited a contact that was wrong or could not be found under the checking rules. A random 10% re-audit of the log found an error rate of 0.8% (1 documented difference in 127 checks). Details are in `01-testing-log/METHODOLOGY.md`, `01-testing-log/full-test/O4-Results-unblinded.xlsx` and `01-testing-log/README.md`.
 
 ## How the team updates this repository
 

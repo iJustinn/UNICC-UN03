@@ -64,7 +64,7 @@ Open CSV copies of the full-test log are in [`full-test/csv/`](full-test/csv/) (
 | `Evaluator, Evaluation Date` | text, date |  | M | Who scored and when |
 | `Evidence and Scoring Rationale` | text |  | M | Scorer's rationale per dimension |
 | `Authoritative Sources` | text |  | - | Sources the scorer cited |
-| `Secondary Reviewer / Date, Reviewer Notes` | text |  | - | Second scoring (12 Critical records, Eason Wang) |
+| `Secondary Reviewer / Date, Reviewer Notes` | text |  | - | Second scoring (the 12 records first rated Critical, Eason Wang) |
 | `Guide Version` | text | 1.0 | M | Scoring guide version |
 
 ## `run-sets.csv`
@@ -88,6 +88,27 @@ Open CSV copies of the full-test log are in [`full-test/csv/`](full-test/csv/) (
 | `source` | text/URL |  | M | Source used |
 | `checked_on` | date |  | M | Date checked |
 | `first_seen_in` | text |  | - | Run or pilot record that first cited it |
+
+## `verified-contacts-scoring-stage.csv`
+
+The 24 contacts checked during scoring on Nov 16, 2026 (exported from the Verified Contacts tab of the scored Toolkit). Same meaning as `verified-contacts.csv`; `first_seen_in` gives the blind record id, and `result` can hold one verdict per item when a row covers several.
+
+## `verified-contacts-corrections-2026-11-30.csv`
+
+| Field | Type | Allowed values / format | Req | Description |
+|---|---|---|---|---|
+| `country` | category | SLE | M | Country |
+| `item_as_cited_by_ai` | text |  | M | Item as in `verified-contacts.csv` |
+| `old_result` | text |  | M | Verdict before the correction (kept unchanged in the other files) |
+| `new_result` | text | verified \| disputed \| partly supported \| not found (note added) \| corrected note | M | Verdict after the correction |
+| `note` | text |  | M | What the newer source says |
+| `source` | text/URL |  | M | Sources |
+| `checked_on` | date |  | M | Date of the correction |
+| `affects_records` | text |  | M | Pilot and full-test records that cite the item |
+
+## `scores-adjudicated.csv`
+
+Same columns as `scores-unblinded.csv`, plus `adjudication`: why a record was rescored on Nov 30, 2026, or why it awaits settlement. Seven records differ in No Misleading / Dangerous Advice, total, normalised score, flags and risk (S-090, S-181, S-111, S-118, S-142, S-191, S-200); four have review status Expert Review Required (S-142, S-156, S-229, S-247). The decision log with old and new values is `02-ai-safety-evaluation/scoring-results/adjudication-2026-11-30.csv`.
 
 ## `trial-key.csv`
 

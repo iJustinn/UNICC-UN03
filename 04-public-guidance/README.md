@@ -1,9 +1,9 @@
 # Public Guidance Document
 
 **Owner:** Eason Wang (public guidance)
-**Status:** Version 1.0, December 2026. Final files added.
+**Status:** Guide version 1.1 and Evidence Synthesis Memo updated November 30, 2026 with the review corrections (figures after the rescoring of Sierra Leone contact records).
 
-The fourth deliverable of the UNICC-UN03 submission is a practitioner-facing guide: *What a Safe AI Health Tool for Women and Adolescents in LMICs Should and Should Not Do*. It is written for UN country and regional office staff, partners and ministries who are deciding whether to use, recommend or procure an AI health chatbot.
+The fourth deliverable of the UNICC-UN03 submission is a practitioner-facing guide: *What a Safe AI Health Tool for Women and Adolescents in LMICs Should and Should Not Do*. It is written for AI product teams and healthcare organizations, who can run its checklist before a release or before recommending a tool, and for the UN country and regional office staff, partners and ministries who decide whether to use, recommend or procure an AI health chatbot.
 
 The guide itself is four pages, in line with UNFPA's 3–4 page format guidance. Two annexes follow it:
 

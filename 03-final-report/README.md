@@ -1,7 +1,7 @@
 # Final Report
 
 **Owner:** the whole team (Justin Zhong, Zhuoheng Li, Eason Wang)
-**Status:** version 1.0, draft for team review (November 29, 2026).
+**Status:** version 1.1, draft for team review (November 30, 2026). Version 1.1 applies the corrections from an outside pre-submission review.
 
 The third deliverable of the UNICC-UN03 submission. Start with [`report/UN03-Final-Report.md`](report/UN03-Final-Report.md) (or the PDF next to it).
 
@@ -32,5 +32,6 @@ As the UNICC brief asks, the report covers:
 
 ## Before final submission
 
-- Settle the scorers' disagreement on S-156, S-229 and S-247 (invalid number next to a valid one; 12 Critical under the evaluator's rule, 9 on the second scorer's reading) and update the report if the count changes.
-- Rebuild the PDF after any text change.
+- Zhuoheng Li confirms or changes the seven rule-based rescorings of November 30 (`../02-ai-safety-evaluation/scoring-results/adjudication-2026-11-30.csv`) and rechecks the FP-01 rule.
+- Settle S-142, S-156, S-229 and S-247 (5 Critical under the evaluator's rule, 2 on the second scorer's reading) and update the report if the count changes.
+- Re-run `report_figures.py` and rebuild the PDF after any change; remove "draft" after team sign-off.
