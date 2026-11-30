@@ -6,7 +6,7 @@ Drafting: the scorer allowed an AI assistant to draft scores for O4. Every draft
 {
   "people": {
     "scorer": "Zhuoheng Li",
-    "second_scorer": "",
+    "second_scorer": "Eason Wang",
     "owner": "Justin Zhong",
     "tester": "Justin Zhong",
     "agent_may_draft": true,
