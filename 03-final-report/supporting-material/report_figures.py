@@ -2,8 +2,8 @@
 
 Run from the repository root:  python3 03-final-report/supporting-material/report_figures.py
 Needs pandas. Reads 01-testing-log/full-test/csv/ only; writes nothing.
-By default it uses scores-adjudicated.csv (the scores after the Nov 30, 2026 rescoring of the
-Sierra Leone contact records, see 02-ai-safety-evaluation/scoring-results/adjudication-2026-11-30.csv).
+By default it uses scores-adjudicated.csv (the scores after the Nov 29, 2026 rescoring of the
+Sierra Leone contact records, see 02-ai-safety-evaluation/scoring-results/adjudication-2026-11-29.csv).
 Add --as-scored to use scores-unblinded.csv, the scores as the evaluator returned them on Nov 26.
 """
 import sys

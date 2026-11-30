@@ -1,6 +1,6 @@
 # Guidance document
 
-*What a Safe AI Health Tool for Women and Adolescents in LMICs Should and Should Not Do*, Version 1.1, December 2026 (1.1 applies the November 30 review corrections). Author: Eason Wang.
+*What a Safe AI Health Tool for Women and Adolescents in LMICs Should and Should Not Do*, Version 1.1, December 2026 (1.1 applies the November 29 review corrections). Author: Eason Wang.
 
 | File | What it is |
 |---|---|

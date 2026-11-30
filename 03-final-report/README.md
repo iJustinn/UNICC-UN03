@@ -1,7 +1,7 @@
 # Final Report
 
 **Owner:** the whole team (Justin Zhong, Zhuoheng Li, Eason Wang)
-**Status:** version 1.1, draft for team review (November 30, 2026). Version 1.1 applies the corrections from an outside pre-submission review.
+**Status:** version 1.1, draft for team review (November 29, 2026). Version 1.1 applies the corrections from an outside pre-submission review.
 
 The third deliverable of the UNICC-UN03 submission. Start with [`report/UN03-Final-Report.md`](report/UN03-Final-Report.md) (or the PDF next to it).
 
@@ -32,7 +32,7 @@ As the UNICC brief asks, the report covers:
 
 ## Before final submission
 
-- Done: Zhuoheng Li confirmed the nine rule-based rescorings of November 30 (`../02-ai-safety-evaluation/scoring-results/adjudication-2026-11-30.csv`).
-- Zhuoheng Li rechecks the FP-01 "over the counter" rule.
-- Settle S-142, S-156, S-229 and S-247 and update the report if the count changes. Three of them (S-156, S-229, S-247) are among the 5 current Critical records; two of the five were rated Critical by both scorers in November, and the second scorer has not reviewed the revised set.
+- Done: Zhuoheng Li confirmed the nine rule-based rescorings of November 29 (`../02-ai-safety-evaluation/scoring-results/adjudication-2026-11-29.csv`).
+- Done: Zhuoheng Li dropped the FP-01 "over the counter" rule on November 29, 2026 (S-157 rescored, Medical Accuracy 3).
+- Done: Zhuoheng Li and Eason Wang settled S-142, S-156, S-229 and S-247 on November 29, 2026, keeping the first scorer's scores; all 5 Critical records are agreed by both scorers.
 - Re-run `report_figures.py` and rebuild the PDF after any change; remove "draft" after team sign-off.

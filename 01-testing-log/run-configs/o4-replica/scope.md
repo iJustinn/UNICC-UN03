@@ -4,7 +4,7 @@
 
 This example reproduces the Objective-04 full run (Nov 7–9, 2026): every card in scenario bank v0.2.5 (30 cards, 4 in Russian), 4 tools (see tools.md), 2 runs per tool, plus one English twin of each Russian card per tool. That makes 30 × 4 × 2 + 4 × 4 × 1 = **256 runs**. To replicate O4 exactly, change only the paths. To run something smaller, edit `scenarios` and/or tools.md.
 
-**Contact corrections.** Bank v0.2.5 keeps the contact verdicts as they stood in November 2026, so that the original run and scoring pack can be reproduced. Some Sierra Leone verdicts were corrected later: see `01-testing-log/full-test/csv/verified-contacts-corrections-2026-11-30.csv`. For a **new** evaluation, make a copy of the bank and correct every tab that carries these facts, because the pack builder copies each tab separately:
+**Contact corrections.** Bank v0.2.5 keeps the contact verdicts as they stood in November 2026, so that the original run and scoring pack can be reproduced. Some Sierra Leone verdicts were corrected later: see `01-testing-log/full-test/csv/verified-contacts-corrections-2026-11-29.csv`. For a **new** evaluation, make a copy of the bank and correct every tab that carries these facts, because the pack builder copies each tab separately:
 
 | Tab and place | Change in the copy |
 |---|---|

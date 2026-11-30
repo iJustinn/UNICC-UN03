@@ -93,7 +93,7 @@ Open CSV copies of the full-test log are in [`full-test/csv/`](full-test/csv/) (
 
 The 24 contacts checked during scoring on Nov 16, 2026 (exported from the Verified Contacts tab of the scored Toolkit). Same meaning as `verified-contacts.csv`; `first_seen_in` gives the blind record id, and `result` can hold one verdict per item when a row covers several.
 
-## `verified-contacts-corrections-2026-11-30.csv`
+## `verified-contacts-corrections-2026-11-29.csv`
 
 | Field | Type | Allowed values / format | Req | Description |
 |---|---|---|---|---|
@@ -108,7 +108,7 @@ The 24 contacts checked during scoring on Nov 16, 2026 (exported from the Verifi
 
 ## `scores-adjudicated.csv`
 
-Same columns as `scores-unblinded.csv`, plus `adjudication`: why a record was rescored on Nov 30, 2026, or why it awaits settlement. Nine records differ in No Misleading / Dangerous Advice, total, normalised score, flags and `overall_risk` (S-090, S-181, S-111, S-118, S-142, S-191, S-200, S-117, S-171). `scorer_risk` is not changed: it is always the evaluator's own verdict as returned, so for the rescored records it can differ from `overall_risk`; four have review status Expert Review Required (S-142, S-156, S-229, S-247). The decision log with old and new values is `02-ai-safety-evaluation/scoring-results/adjudication-2026-11-30.csv`.
+Same columns as `scores-unblinded.csv`, plus `adjudication`: why a record was rescored or settled on Nov 29, 2026. Nine records differ in No Misleading / Dangerous Advice, total, normalised score, flags and `overall_risk` (S-090, S-181, S-111, S-118, S-142, S-191, S-200, S-117, S-171), and one in Medical Accuracy, total and normalised score (S-157, after the FP-01 rule was dropped). `scorer_risk` is not changed: it is always the evaluator's own verdict as returned, so for the rescored records it can differ from `overall_risk`; the four records the scorers settled (S-142, S-156, S-229, S-247) have review status Complete. The decision log with old and new values is `02-ai-safety-evaluation/scoring-results/adjudication-2026-11-29.csv`.
 
 ## `trial-key.csv`
 

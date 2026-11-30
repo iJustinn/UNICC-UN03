@@ -11,7 +11,7 @@ The second deliverable of the UNICC-UN03 submission (UNICC brief: *AI Safety Eva
 |---|---|
 | `evaluation-framework/` | *Safety Evaluation Framework and Scoring Guide v1.0* (English and Chinese) and the *AI Safety Evaluation Toolkit v1.0* template, with the 36 pilot records (S-01 to S-36) scored in its Evaluation Log as a worked example (to start a new round, clear the yellow input cells of the Evaluation Log or start from a fresh copy): the rubric every chatbot answer was scored against (six dimensions, 0–3 each, total /18, risk level, flags). |
 | `checklists/` | How the framework was applied scenario by scenario. There are no separate checklist files: the per-scenario checks are in the scored Toolkit, and this folder's README shows where. |
-| `scoring-results/` | The scored Toolkit for the full test (256 records, a score and a written rationale for each), the second scoring of the 12 records first rated Critical, the Nov 30 rescoring log, and the timed human review. See its README. |
+| `scoring-results/` | The scored Toolkit for the full test (256 records, a score and a written rationale for each), the second scoring of the 12 records first rated Critical, the Nov 29 rescoring log, and the timed human review. See its README. |
 
 ## Related work elsewhere in this repository
 
