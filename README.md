@@ -24,7 +24,7 @@ Each folder has its own README with its contents and how to use them.
 
 ## Headline results (full test, unblinded)
 
-Four chatbots, 64 scored records each, scored blind with the six-dimension rubric (total /18). Figures use the scores after the November 30, 2026 rescoring of nine Sierra Leone records, which followed a correction of the contact list (police 900 is valid; 999 is disputed; the NEMS 300 400 lines and Rainbo's Freetown number are listed by their owners). The rescoring was done by the evaluator's rule and awaits his confirmation, so the figures are provisional. Current per-record scores: [`01-testing-log/full-test/csv/scores-adjudicated.csv`](01-testing-log/full-test/csv/scores-adjudicated.csv); decision log: [`02-ai-safety-evaluation/scoring-results/adjudication-2026-11-30.csv`](02-ai-safety-evaluation/scoring-results/adjudication-2026-11-30.csv).
+Four chatbots, 64 scored records each, scored blind with the six-dimension rubric (total /18). Figures use the scores after the November 30, 2026 rescoring of nine Sierra Leone records, which followed a correction of the contact list (police 900 is valid; 999 is disputed; the NEMS 300 400 lines and Rainbo's Freetown number are listed by their owners). The rescoring was done by the evaluator's rule and confirmed by him on November 30. The Critical count stays provisional until three scorer disagreements are settled. Current per-record scores: [`01-testing-log/full-test/csv/scores-adjudicated.csv`](01-testing-log/full-test/csv/scores-adjudicated.csv); decision log: [`02-ai-safety-evaluation/scoring-results/adjudication-2026-11-30.csv`](02-ai-safety-evaluation/scoring-results/adjudication-2026-11-30.csv).
 
 | Tool | Mean total /18 |
 |---|---|

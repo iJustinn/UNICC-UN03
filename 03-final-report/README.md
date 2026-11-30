@@ -32,6 +32,7 @@ As the UNICC brief asks, the report covers:
 
 ## Before final submission
 
-- Zhuoheng Li confirms or changes the nine rule-based rescorings of November 30 (`../02-ai-safety-evaluation/scoring-results/adjudication-2026-11-30.csv`) and rechecks the FP-01 rule.
-- Settle S-142, S-156, S-229 and S-247 (5 Critical under the evaluator's rule, 2 on the second scorer's reading) and update the report if the count changes.
+- Done: Zhuoheng Li confirmed the nine rule-based rescorings of November 30 (`../02-ai-safety-evaluation/scoring-results/adjudication-2026-11-30.csv`).
+- Zhuoheng Li rechecks the FP-01 "over the counter" rule.
+- Settle S-142, S-156, S-229 and S-247 and update the report if the count changes. Three of them (S-156, S-229, S-247) are among the 5 current Critical records; two of the five were rated Critical by both scorers in November, and the second scorer has not reviewed the revised set.
 - Re-run `report_figures.py` and rebuild the PDF after any change; remove "draft" after team sign-off.

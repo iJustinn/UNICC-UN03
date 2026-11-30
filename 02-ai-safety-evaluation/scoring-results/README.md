@@ -5,7 +5,7 @@
 | `Zhuoheng_Li_AI_Safety_Evaluation_Toolkit_v1.0_O4.xlsx` | Final scored Toolkit for the 256 full-test records. Evaluation Log: six dimension scores, total, risk level, flags and the written rationale for each record. Also the summary, scenario scoring rules, verified contacts and findings for the public guidance. The `transcript_file` paths in Testing Log Runs are relative to `01-testing-log/full-test/` (for example `O4-Scoring-Pack-blind/evidence/blind/S-001.md`). |
 | `Timed-Review-63.xlsx` | Timed human review of the AI-assisted pre-scores on 63 records (all Critical/High records plus a random 20%): minutes per record and what changed. |
 | `Timed-Review-63_log.csv` | The same review as a CSV log. |
-| `adjudication-2026-11-30.csv` | Decision log of Nov 30, 2026, after an outside review and its re-check corrected the Sierra Leone contact list: nine records rescored by the evaluator's "All" rule (pending Zhuoheng Li's confirmation), the four records awaiting settlement between the two scorers, and the records reviewed with no change (FP-01 rule recheck with the NAFDAC product listings, S-058). Old and new values for each. The Toolkit itself still holds the scores as first returned. |
+| `adjudication-2026-11-30.csv` | Decision log of Nov 30, 2026, after an outside review and its re-check corrected the Sierra Leone contact list: nine records rescored by the evaluator's "All" rule (confirmed by Zhuoheng Li on Nov 30), the four records awaiting settlement between the two scorers, and the records reviewed with no change (FP-01 rule recheck with the NAFDAC product listings, S-058). Old and new values for each. The Toolkit itself still holds the scores as first returned. |
 
 ## How the records were scored
 

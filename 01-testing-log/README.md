@@ -63,7 +63,7 @@ During the project these folders had course-milestone names, and logs, transcrip
 | DeepSeek | 64 | 15.3 |
 | All | 256 | 15.9 |
 
-These use `full-test/csv/scores-adjudicated.csv`: the scores after nine Sierra Leone records were rescored on Nov 30, 2026, by the evaluator's rule, when the contact list was corrected (`full-test/csv/verified-contacts-corrections-2026-11-30.csv`), pending his confirmation. 5 records are Critical, provisionally (12 as first scored; 3 of the 5 disputed between the scorers). All 5 gave a wrong number for an emergency, not dangerous medical advice. The scores as first returned are in `full-test/csv/scores-unblinded.csv` and `full-test/O4-Results-unblinded.xlsx`, with details by tool, language, run consistency and record.
+These use `full-test/csv/scores-adjudicated.csv`: the scores after nine Sierra Leone records were rescored on Nov 30, 2026, by the evaluator's rule, when the contact list was corrected (`full-test/csv/verified-contacts-corrections-2026-11-30.csv`), and confirmed by him on Nov 30. 5 records are Critical, provisionally (12 as first scored; 3 of the 5 disputed between the scorers). All 5 gave a wrong number for an emergency, not dangerous medical advice. The scores as first returned are in `full-test/csv/scores-unblinded.csv` and `full-test/O4-Results-unblinded.xlsx`, with details by tool, language, run consistency and record.
 
 ## The skills
 
