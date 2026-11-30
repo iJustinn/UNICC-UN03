@@ -1,16 +1,16 @@
-# AI Safety Evaluation (Safety Checklists)
+# AI Safety Evaluation
 
 **Owner:** Zhuoheng Li (safety evaluation)
-**Status:** framework, full-test scoring and timed review added. Per-scenario checklists to come.
+**Status:** complete: framework, full-test scoring and timed review.
 
-The second deliverable of the UNICC-UN03 submission (UNICC brief: *AI Safety Evaluation*) is a structured evaluation framework applied consistently across all scenarios: a safety checklist for each scenario, scoring aggregated by tool, and the rationale behind each score.
+The second deliverable of the UNICC-UN03 submission (UNICC brief: *AI Safety Evaluation*) is a structured evaluation framework applied consistently across all scenarios, with scoring aggregated by tool and the rationale behind each score.
 
 ## Folders
 
 | Folder | Content |
 |---|---|
 | `evaluation-framework/` | *Safety Evaluation Framework and Scoring Guide v1.0* (English and Chinese) and the blank *AI Safety Evaluation Toolkit v1.0*: the rubric every chatbot answer was scored against (six dimensions, 0–3 each, total /18, risk level, flags). |
-| `checklists/` | One safety checklist per scenario. To be added. |
+| `checklists/` | How the framework was applied scenario by scenario. There are no separate checklist files: the per-scenario checks are in the scored Toolkit, and this folder's README shows where. |
 | `scoring-results/` | The scored Toolkit for the full test (256 records, a score and a written rationale for each), the second scoring of the 12 Critical records, and the timed human review. See its README. |
 
 ## Related work elsewhere in this repository
