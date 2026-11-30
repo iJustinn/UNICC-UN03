@@ -32,6 +32,5 @@ As the UNICC brief asks, the report covers:
 
 ## Before final submission
 
-- Agree the scoring rule for an invalid number given alongside a valid one (affects 3 of the 12 Critical records) and update the report if it changes the count.
-- Update report section 5.2 to match the final files in `../02-ai-safety-evaluation/`.
+- Settle the scorers' disagreement on S-156, S-229 and S-247 (invalid number next to a valid one; 12 Critical under the evaluator's rule, 9 on the second scorer's reading) and update the report if the count changes.
 - Rebuild the PDF after any text change.
